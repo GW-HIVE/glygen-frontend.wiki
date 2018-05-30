@@ -1,0 +1,17 @@
+1)Vanilla Javascript: JavaScript is the programming language of HTML and the Web.
+ 
+2)Jquery: The purpose of jQuery is to make it much easier to use JavaScript on your website.
+
+3)AJAX: AJAX allows web pages to be updated asynchronously by exchanging data with a web server behind the scenes.
+ 
+4)Bootstrap framework: for developing a responsive design (http://getbootstrap.com/docs/3.3/).
+
+5)Mustache Template: Mustache provides templates and views as the basis for creating dynamic templates.
+
+6)Moment.JS:Parse, validate, manipulate, and display dates and times in JavaScript.
+
+7)Alertify.Js: AlertifyJS is a javascript framework for developing pretty browser dialogs and notifications.
+
+8)Chosen.Js: Chosen is a jQuery plugin that makes long, unwieldy select boxes much more user-friendly.
+
+9)Data Format: Receives data in JSON format.
