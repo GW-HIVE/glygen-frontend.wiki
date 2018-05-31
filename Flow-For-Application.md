@@ -1,3 +1,4 @@
+[GlyGenFlow](https://github.com/GW-HIVE/glygen-frontend/wiki/images/Glygenwebpage_flow.png)
 
 ##  Search Workflow:
 
