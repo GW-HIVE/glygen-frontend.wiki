@@ -1,0 +1,3 @@
+# Frontend - Pages
+The following are the required pages for the user management system:
+This web service will log interactions of the user with the frontend, what kind of functions he uses and errors he encounters. Each log entry consists of the user ID (can be anonymous), the page the error or interaction occurred, the type of logging (error or user interaction) an ID identifying the displayed data set and a generic log message in JSON format providing additional details. The JSON format will be specific for each page and log message type.
