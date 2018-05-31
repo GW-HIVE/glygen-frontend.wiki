@@ -1,4 +1,4 @@
- **The University of Georgia.                                             The George Washington University. **                                                    
+ The University of Georgia.                                             The George Washington University.                                                   
                                                      
  
                                                                           
