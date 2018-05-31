@@ -2,8 +2,8 @@
               1)Glycan-Search
               2)Protein-Search
               3)Glycoprotein- Search.
-Each Search will page will be invoked using search-init web service. This web form is used to initialize the search fields of the search webpage:
-Search Workflow:
+### Each Search will page will be invoked using search-init web service. This web form is used to initialize the search fields of the search webpage:
+### Search Workflow:
 ================
 User enters search criteria on the search page.
 1.JavaScript generates a JSON search query calls search WS.
