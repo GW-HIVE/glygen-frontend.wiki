@@ -17,5 +17,5 @@
 
 
 
-* [Ajax Call](https://github.com/GW-HIVE/glygen-frontend/wiki/Ajax call)
+* [Ajax Call](https://github.com/GW-HIVE/glygen-frontend/wiki/Ajax-call)
 
