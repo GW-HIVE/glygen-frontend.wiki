@@ -1,4 +1,4 @@
-![](/images/Glygenwebpage_flow.png)
+[[/images/Glygenwebpage_flow.png]]
 ##  Search Workflow:
 
 
