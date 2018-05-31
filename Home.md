@@ -1,5 +1,6 @@
+# Welcome to the GlyGen-frontend wiki!  
 [[/images/Glygen.png]]
-### Welcome to the GlyGen-frontend wiki!  
+
 
 
 GlyGen is a data integration and dissemination project for carbohydrate and glycoconjugate related data.
