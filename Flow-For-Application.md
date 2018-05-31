@@ -3,8 +3,8 @@
 
 
 
-The user enters search criteria on the search page.
- 1JavaScript generates a JSON search query calls search WS.
+ ``The user enters search criteria on the search page.
+ JavaScript generates a JSON search query calls search WS.
  2Search WS returns the result list ID
  3Result list ID is passed to the list page
  4Result list ID is passed to list WS together with information about sorting and number of requested results
