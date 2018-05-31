@@ -17,5 +17,5 @@
 
 
 
-* [Ajax Call](https://github.com/GW-HIVE/glygen-frontend/wiki/User-Management)
+* [Ajax Call](https://github.com/GW-HIVE/glygen-frontend/wiki/Ajax call)
 
