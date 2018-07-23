@@ -53,7 +53,7 @@ exports.config = {
 The test scripts are written in this file.
 ```javascript
 describe('Glycan Search testing', function () {
-  var website_url = 'http://glycomics.ccrc.uga.edu/ggtest/gui/'; //'http://localhost:8888/current/';
+  var website_url = 'http://glycomics.ccrc.uga.edu/ggtest/gui/';
 
   // browser.waitForAngularEnabled(false);
   browser.ignoreSynchronization = true;
