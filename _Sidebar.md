@@ -21,4 +21,8 @@
 
 
 
+* [Activity tracking](https://github.com/GW-HIVE/glygen-frontend/wiki/Logging-user-activity)
+
+
+
 * [Protractor JS testing](https://github.com/GW-HIVE/glygen-frontend/wiki/Protractor-JS-testing)
