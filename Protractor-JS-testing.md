@@ -73,6 +73,11 @@ The describe() is what we call a suite. This is basically a component of your ap
 Inside of that you've got the it() function. This is called a spec. It's a JavaScript function that says what some piece of your program should do. For each suite, you can have as many specs as you want to test.
 In the it() spec you interact with the page elements and compare the expected and the actual results using the expect() method. More info on how to interact with page elements using various identifiers can be found in the reference documentation links below.
 
+
+## Running protractor test on Docker-jenkins
+[The readme file in this link has info about how to run it on Docker with Jenkins](https://github.com/GW-HIVE/glygen-infrastructure/tree/master/docker-protractor)
+
+
 ## Reference
 
 + https://www.protractortest.org/#/tutorial
