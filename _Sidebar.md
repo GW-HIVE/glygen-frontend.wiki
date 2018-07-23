@@ -21,4 +21,4 @@
 
 
 
-* [Protractor JS testing] (https://github.com/GW-HIVE/glygen-frontend/wiki/Protractor-JS-testing)
+* [Protractor JS testing](https://github.com/GW-HIVE/glygen-frontend/wiki/Protractor-JS-testing)
