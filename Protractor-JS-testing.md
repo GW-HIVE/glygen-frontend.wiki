@@ -30,7 +30,46 @@ Protractor works with AngularJS versions greater than 1.0.6/1.1.4, and is compat
 3. In a new terminal, go to the directory where your “conf.js” and “spec.js” files reside.
 4. Now run the test by typing: “protractor conf.js”
 
+## Writing test scripts
+Protractor needs two files to run, a spec file and a configuration file.
 
+### Conf.js file
+
+The configuration file lets you change things like which browsers are used and how to connect to the Selenium Server. It also tells where your spec file is. The capabilities object describes the browser to be tested against.
+`exports.config = {
+    framework: 'jasmine',
+    seleniumAddress: 'http://localhost:4444/wd/hub',
+    specs: ['spec.js'],
+    multiCapabilities: [{
+        browserName: 'firefox'
+    }, {
+        browserName: 'chrome'
+    }]
+}`
+
+### Spec.js
+
+The test scripts are written in this file.
+
+`describe('Glycan Search testing', function () {
+  var website_url = 'http://glycomics.ccrc.uga.edu/ggtest/gui/'; //'http://localhost:8888/current/';
+
+  // browser.waitForAngularEnabled(false);
+  browser.ignoreSynchronization = true;
+  //------------------------------------------------
+  it('should go to Glycan Search page', function () {
+    browser.get(website_url);
+    //click on the Glycan "explore" button
+    element.all(by.css('.gg-card-explore')).first().click();
+
+    expect(browser.getTitle()).toEqual('Glycan Search');
+    expect(browser.getCurrentUrl()).toEqual(website_url + 'glycan_search.html');
+  });
+});`
+
+ The describe() is what we call a suite. This is basically a component of your application; this could be a class or just a slew of functions.
+Inside of that you've got the it() function. This is called a spec. It's a JavaScript function that says what some piece of your program should do. For each suite, you can have as many specs as you want to test.
+In the it() spec you interact with the page elements and compare the expected and the actual results using the expect() method. More info on how to interact with page elements using various identifiers can be found in the reference documentation links below.
 
 ## Reference
 
