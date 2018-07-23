@@ -19,3 +19,6 @@
 
 * [Ajax Call](https://github.com/GW-HIVE/glygen-frontend/wiki/Ajax-call)
 
+
+
+* [Protractor JS testing] (https://github.com/GW-HIVE/glygen-frontend/wiki/Protractor-JS-testing)
