@@ -1,1 +1,34 @@
--
+# User tracking and activity logging
+
+### Overview
+To understand errors on our website and to get certain usage statistics, tracking user's activity on the website is a important. Analysis of this user acitivity data also helps in creating individually focused recommendations. Details like page visited, certain navigational click events, errors, etc. are sent to the Web service.
+
+## How it works?
+The main processing is handled by the javascript file activity_tracker.js <br/>
+It's included in every page of the website and there's a "body onload" call to it's tracking function. This `<body onload="tracking()">` call makes sure that there is always a pop up prompt unless the user has selected a choice and also makes sure the page visits are logged before any user click events.
+
+Now this is a two step process;
+1. The user is prompted with a choice of being tracked or not where they are assigned a **user ID**.
+2. The **logging** happens in the background.
+
+### Assigning User ID
+The user is given a choice whether they want their activity on the website to be tracked or not.
+* If the user selects "Allow" then a unique ID is assigned and stored in the localStorage() of the user's browser.
+* Else the user is assigned "Anonymous" as an ID.
+
+(When the users have not made a choice they are logged with "Anonymous" ID).
+
+### Logging activity
+On various events and interactions (mentioned in detail further below) on the webpage `activityTracker()` function is triggered. <br/>
+This function collects the following data and sends to the server over an ajax connection;
+* "id": Search list or Detail ID. It's empty if the page being logged doesn't have an ID.
+* "user": The user ID assigned
+* "type": type of log event ("user" or "error")
+* "page": current page path after the domain URL
+* "message": This is a message describing a log. It's empty for only page visit logs.
+
+The type, id and message are sent from the respective events to this function.
+
+## What is being logged?
+
+## javascript error logs
