@@ -36,7 +36,8 @@ Protractor needs two files to run, a spec file and a configuration file.
 ### Conf.js file
 
 The configuration file lets you change things like which browsers are used and how to connect to the Selenium Server. It also tells where your spec file is. The capabilities object describes the browser to be tested against.
-`exports.config = {
+
+``exports.config = {
     framework: 'jasmine',
     seleniumAddress: 'http://localhost:4444/wd/hub',
     specs: ['spec.js'],
@@ -45,13 +46,13 @@ The configuration file lets you change things like which browsers are used and h
     }, {
         browserName: 'chrome'
     }]
-}`
+}``
 
 ### Spec.js
 
 The test scripts are written in this file.
 
-`describe('Glycan Search testing', function () {
+```describe('Glycan Search testing', function () {
   var website_url = 'http://glycomics.ccrc.uga.edu/ggtest/gui/'; //'http://localhost:8888/current/';
 
   // browser.waitForAngularEnabled(false);
@@ -65,7 +66,7 @@ The test scripts are written in this file.
     expect(browser.getTitle()).toEqual('Glycan Search');
     expect(browser.getCurrentUrl()).toEqual(website_url + 'glycan_search.html');
   });
-});`
+});```
 
  The describe() is what we call a suite. This is basically a component of your application; this could be a class or just a slew of functions.
 Inside of that you've got the it() function. This is called a spec. It's a JavaScript function that says what some piece of your program should do. For each suite, you can have as many specs as you want to test.
