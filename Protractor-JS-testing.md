@@ -31,7 +31,7 @@ Protractor works with AngularJS versions greater than 1.0.6/1.1.4, and is compat
 
 ## Reference
 ***
-https://www.protractortest.org/#/tutorial
+https://www.protractortest.org/#/tutorial 
 https://www.protractortest.org/#/toc
 https://github.com/angular/protractor/blob/master/docs/faq.md
 https://github.com/angular/protractor/tree/master/docs
