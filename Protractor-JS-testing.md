@@ -30,7 +30,7 @@ Protractor works with AngularJS versions greater than 1.0.6/1.1.4, and is compat
 3. In a new terminal, go to the directory where your “conf.js” and “spec.js” files reside.
 4. Now run the test by typing: “protractor conf.js”
 
-## Writing test scripts
+## Writing the test scripts
 Protractor needs two files to run, a spec file and a configuration file.
 
 ### Conf.js file
