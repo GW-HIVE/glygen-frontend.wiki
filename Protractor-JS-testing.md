@@ -3,6 +3,7 @@
 Protractor is an end-to-end test framework for Angular and AngularJS applications. Protractor is a Node.js program built on top of WebDriverJS. Protractor runs tests against your application running in a real browser, interacting with it as a user would.
 
 ### Compatibility
+
 Protractor 5 is compatible with nodejs v6 and newer.
 
 Protractor works with AngularJS versions greater than 1.0.6/1.1.4, and is compatible with Angular applications. Note that for Angular apps, the binding and model locators are not supported. We recommend using by.css.
@@ -12,6 +13,7 @@ Protractor works with AngularJS versions greater than 1.0.6/1.1.4, and is compat
 ***
 
 ### Setup
+
 1. Visit https://nodejs.org/en/ and download Node js (version 8.xx.x)
 2. Install this node js on your machine
 3. Open terminal and check installation by typing “node --version”
@@ -22,6 +24,7 @@ Protractor works with AngularJS versions greater than 1.0.6/1.1.4, and is compat
 (Note: if any of these commands don’t work you probably need root access, type “sudo” before these commands and try again)
 
 ### Running protractor test
+
 1. Start the web server: “webdriver-manager start”
 2. Now the Selenium web server is running on: http://localhost:4444/wd/hub
 3. In a new terminal, go to the directory where your “conf.js” and “spec.js” files reside.
@@ -30,8 +33,8 @@ Protractor works with AngularJS versions greater than 1.0.6/1.1.4, and is compat
 
 
 ## Reference
-***
-https://www.protractortest.org/#/tutorial 
-https://www.protractortest.org/#/toc
-https://github.com/angular/protractor/blob/master/docs/faq.md
-https://github.com/angular/protractor/tree/master/docs
+
++ https://www.protractortest.org/#/tutorial
++ https://www.protractortest.org/#/toc
++ https://github.com/angular/protractor/blob/master/docs/faq.md
++ https://github.com/angular/protractor/tree/master/docs
