@@ -61,3 +61,11 @@ Steps for deploying source code to test server with maven script.
   ```
   mvn compile
   ```
+  You'll receive a long message, with last part stating "BUILD SUCCESS". If this is not the message, please contact your supervisor or Rene.
+
++ Exit the server
+  ```
+  exit
+  ```
+
+That's it, you are done.
