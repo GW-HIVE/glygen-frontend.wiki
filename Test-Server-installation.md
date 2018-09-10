@@ -17,28 +17,28 @@ Steps for deploying source code to test server with maven script.
 
 + (if you are a new user do this step else skip to next).
 
-Clone the git repository:
-```
-git clone https://github.com/GW-HIVE/glygen-frontend.git
-```
+  Clone the git repository:
+  ```
+  git clone https://github.com/GW-HIVE/glygen-frontend.git
+  ```
 
 + Move to folder "\glygen-frontend"
-```
-cd glygen-frontend
-```
+  ```
+  cd glygen-frontend
+  ```
 
 + update this repository, pull the latest GitHub changes
-```
-git pull
-```
-you'll be prompted for your GitHub username and password, enter them.
+  ```
+  git pull
+  ```
+  you'll be prompted for your GitHub username and password, enter them.
 
 + Now move to folder "\Front-End"
-```
-cd Front-End
-```
+  ```
+  cd Front-End
+  ```
 
 + Deploying code by running maven script
-```
-mvn compile
-```
+  ```
+  mvn compile
+  ```
