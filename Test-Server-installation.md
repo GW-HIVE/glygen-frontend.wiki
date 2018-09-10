@@ -1,10 +1,12 @@
 ## Installation of source code on the Test Server
 Steps for deploying source code to test server with maven script.
 
-+ VPN to GW server: go.vpn.gwu.edu
++ VPN to GW server: 
+go.vpn.gwu.edu
 
 + connect to GW test server
 Open your terminal and type the following
+
 ssh <user_name>@glygen-vm-tst.biochemistry.gwu.edu
 ```
 ssh glagarwal@glygen-vm-tst.biochemistry.gwu.edu
@@ -12,12 +14,13 @@ ssh glagarwal@glygen-vm-tst.biochemistry.gwu.edu
 you'll be prompted for your username and password, enter them.
 
 + (if you are a new user do this step else skip to next).
+
 Clone the git repository:
 ```
 git clone https://github.com/GW-HIVE/glygen-frontend.git
 ```
 
-+ Move to folder "/glygen-frontend"
++ Move to folder "\glygen-frontend"
 ```
 cd glygen-frontend
 ```
@@ -28,7 +31,7 @@ git pull
 ```
 you'll be prompted for your GitHub username and password, enter them.
 
-+ Now move to folder "Front-End"
++ Now move to folder "\Front-End"
 ```
 cd Front-End
 ```
