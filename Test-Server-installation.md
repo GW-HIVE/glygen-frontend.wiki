@@ -10,7 +10,7 @@ Steps for deploying source code to test server with maven script.
   Open your terminal and type the following
 
   ssh <user_name>@glygen-vm-tst.biochemistry.gwu.edu
-  ```
+  ```shell
   ssh glagarwal@glygen-vm-tst.biochemistry.gwu.edu
   ```
   you'll be prompted for your username and password, enter them.
@@ -18,7 +18,7 @@ Steps for deploying source code to test server with maven script.
 + (if you are a new user do this step else skip to next).
 
   Clone the git repository:
-  ```
+  ```git
   git clone https://github.com/GW-HIVE/glygen-frontend.git
   ```
 
