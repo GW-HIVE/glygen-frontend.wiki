@@ -27,6 +27,25 @@ Steps for deploying source code to test server with maven script.
   cd glygen-frontend
   ```
 
++ Change to the GitHub branch you wish to update on the server.
+  git checkout <branch_name>
+  ```
+  git checkout ver_1.0
+  ```
+
++ Check whether it's switched to the desired branch
+  ```
+  git branch
+  ```
+
+  The current working branch will be displayed with a "*" before it.
+  ```
+    7fece56
+    master
+    ver1-simplifyed-search
+  * ver_1.0
+  ```
+
 + update this repository, pull the latest GitHub changes
   ```
   git pull
