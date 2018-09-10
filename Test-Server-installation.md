@@ -39,7 +39,7 @@ Steps for deploying source code to test server with maven script.
   ```
 
   The current working branch will be displayed with a "*" before it.
-  ```bash
+  ```shell
     7fece56
     master
     ver1-simplifyed-search
