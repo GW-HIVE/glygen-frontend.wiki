@@ -1,5 +1,8 @@
 The first release of the GlyGen Front-end.
 
+## Release 1.0.2
+* 
+
 ## Release 1.0.1
 * Fixing spelling errors on multiple pages.
 * Text updates on multiple pages.
