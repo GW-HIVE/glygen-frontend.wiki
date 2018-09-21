@@ -1,11 +1,11 @@
-## Installation of source code on the Test Server
-Steps for deploying source code to test server with maven script.
+## Installation of source code on the respective servers
+Steps for deploying source code to a server with maven script.
 
 + VPN to GW server: 
 
   go.vpn.gwu.edu
 
-+ connect to GW test server
++ connect to the GW server (ex.: GW test server)
 
   Open your terminal and type the following
 
@@ -58,9 +58,23 @@ Steps for deploying source code to test server with maven script.
   ```
 
 + Deploying code by running maven script
-  ```
-  mvn compile
-  ```
+  + If you are on ver_1.0 branch then simply run the below command
+    ```
+    mvn compile
+    ```
+  + Otherwise run the following command
+    + For Test server:
+      ```
+      mvn -Ptest compile
+      ```
+    + For Beta server:
+      ```
+      mvn -Pbeta compile
+      ```
+    + For Production server:
+      ```
+      mvn -Pprod compile
+      ```
   You'll receive a long message, with last part stating "BUILD SUCCESS". If this is not the message, please contact your supervisor or Rene.
 
 + Exit the server
