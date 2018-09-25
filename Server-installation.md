@@ -58,11 +58,6 @@ Steps for deploying source code to a server with maven script.
   ```
 
 + Deploying code by running maven script
-  + If you are on ver_1.0 branch then simply run the below command
-    ```
-    mvn compile
-    ```
-  + Otherwise run the following command
     + For Test server:
       ```
       mvn -Ptest compile
