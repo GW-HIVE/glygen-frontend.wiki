@@ -26,3 +26,6 @@
 
 
 * [Protractor JS testing](Protractor-JS-testing)
+
+
+* [Installation script](Server-installation)
