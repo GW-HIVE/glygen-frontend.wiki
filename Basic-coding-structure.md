@@ -1,12 +1,12 @@
 
- # Copy the template file code before creating an HTML new file.  
-As template file consist of all required file.Check template.html
+ # Copy the template file code before creating a new HTML file.  
+As a template file consists of all required file. Check template.html
 #    Common Files
  1. header.html:	To include the header for the page.
 1.  footer.html:	To include footer for the page.
 1.  navbar.js:	JavaScript file for Navigation
 1.  utility.js:	This consist of failure function and timeout function which we use in configuring ajax
-1.  ws_url.js:	This consist of function to call URL for API where we have defined all API URL with base URL in               one file.
+1.  ws_url.js:	This consist of function to call URL for API where we have defined all API URL with base URL in one file.
 1.  activity_tracker.js:    This will track user activity on the portal
 	
 # External Libraries used:
