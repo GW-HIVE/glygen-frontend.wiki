@@ -21,7 +21,7 @@
 ### Play with the simulator
 + [Visualizing Git](http://git-school.github.io/visualizing-git/)
 
-### Aggregated resources to learn Github
+### Other aggregated resources to learn Github
 + [Free video course](https://www.pluralsight.com/courses/code-school-git-real?utm_source=github&utm_medium=codeschool_option&utm_campaign=trygit)
 + [Learn Git](http://try.github.io/)
 + [Other resources](https://help.github.com/articles/git-and-github-learning-resources/)
