@@ -20,7 +20,7 @@
 * [Release notes](Release-notes)
 
 
-* [Upcoming milestones]
+* [Upcoming milestones](Version-1.1-milestones)
 
 
 * [Installation script](Server-installation)
