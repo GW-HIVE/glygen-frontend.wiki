@@ -13,19 +13,14 @@
 
 
 
-* [User Management](User-Management)
-
-
-
-* [Ajax Call](Ajax-call)
-
-
-
 * [Activity tracking](Logging-user-activity)
 
 
 
-* [Protractor JS testing](Protractor-JS-testing)
+* [Release notes](Release-notes)
+
+
+* [Upcoming milestones]
 
 
 * [Installation script](Server-installation)
