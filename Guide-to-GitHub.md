@@ -18,7 +18,7 @@
 + [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 + [Documenting on Github](https://guides.github.com/features/wikis/)
 
-## Play with the simulator
+### Play with the simulator
 + [Visualizing Git](http://git-school.github.io/visualizing-git/)
 
 ### Aggregated resources to learn Github
