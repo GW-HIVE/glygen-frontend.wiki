@@ -1,7 +1,7 @@
 The first release of the GlyGen Front-end.
 
 ## Release 1.0.2
-* 
+* Updated Maven scripts to copy files to a specific server.
 
 ## Release 1.0.1
 * Fixing spelling errors on multiple pages.
