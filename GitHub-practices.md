@@ -1,3 +1,4 @@
+## What goes where?:
 + Any bug fixes go into the current version (eg.: ver_1.0) branch. This gets deployed to beta and PRD servers.
 + The Master branch (i.e. the next major version) gets deployed to the test server.
 + Other modifications go into the master branch or individual feature branches.
