@@ -1,7 +1,7 @@
 ### Important wikis
 
 
-* [HOME](/)
+* [HOME](wiki)
 
 * [Application Flow](Flow-For-Application)
 
