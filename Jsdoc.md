@@ -12,21 +12,21 @@
 Block tags, which are at the top level of a JSDoc comment.
 Inline tags, which are within the text of a block tag or a description.
 
-1.      ** Block and inline tags in JSDoc comments**
+1.**Block and inline tags in JSDoc comments**
 `/**`
  `* Set the shoe's color. Use {@link Shoe#setSize} to set the shoe size.`
  `*`
  `* @param {string} color - The shoe's color.`
  `*/`
 
-1. **Inline tag used within a block tag**
+2. **Inline tag used within a block tag**
 `/**`
  `* Set the shoe's color.`
  `*`
  `* @param {SHOE_COLORS} color - The shoe color. Must be an enumerated`
  `* value of {@link SHOE_COLORS}.`
  `*/`
-1. **Multiple block tags separated by line breaks**
+3. **Multiple block tags separated by line breaks**
 `/**`
  `* Set the color and type of the shoelaces.`
  `*`
