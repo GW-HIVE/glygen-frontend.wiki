@@ -1,6 +1,8 @@
 Detailed changelog of version 1.1:
 * Rectified sidebar menu highlighting issues
 * Updated Maven script to support installing code to individual servers (test, beta, prod) and their respective domain_url files.
+* Added Live commenting tool (Pageproofer) for test and beta website.
+* Created a Java program to create JSON key-value file from the excel sheet.
 
 Detailed changelog of version 1.1:(Rupali)
 * Summary table for quick search results
