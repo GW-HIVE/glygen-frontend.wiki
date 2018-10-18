@@ -1,5 +1,5 @@
 
- 
+ Disabled subtype in glycan advanced search.
 
      
 
