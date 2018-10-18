@@ -1,5 +1,5 @@
 
-      * Disabled subtype in glycan advanced search.
+* Disabled subtype in glycan advanced search.
 * Created simplified search for glycan, protein, and glycoprotein searches.
 * Added headline to detail pages. 
 * Sticky footer.
