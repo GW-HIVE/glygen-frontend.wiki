@@ -5,7 +5,7 @@ To understand errors on our website and to get certain usage statistics, trackin
 
 ## How it works?
 The main processing is handled by the javascript file activity_tracker.js <br/>
-It's included in every page of the website and there's a "body onload" call to it's tracking function. This `<body onload="tracking()">` call makes sure that there is always a pop up prompt unless the user has selected a choice and also makes sure the page visits are logged before any user click events.
+It's included in every page of the website and there's a `body onload` call to it's tracking function. This `<body onload="tracking()">` call makes sure that there is always a pop up prompt unless the user has selected a choice and also makes sure the page visits are logged before any user click events.
 
 Now this is a two step process;
 1. The user is prompted with a choice of being tracked or not where they are assigned a **user ID**.
@@ -16,6 +16,8 @@ The user is given a choice whether they want their activity on the website to be
 * If the user selects "Allow" then a unique ID is assigned and stored in the localStorage() of the user's browser.
 * If the user doesn't make a choice then the user is assigned "Undecided" as the ID.
 * Else the user is assigned "Anonymous" as an ID.
+
+This ID is stored in the localStorage of the browser, also referred as the HTML5 Web Storage.
 
 ### Logging activity
 On various events and interactions (mentioned in detail further below) on the webpage `activityTracker()` function is triggered. <br/>
@@ -29,5 +31,27 @@ This function collects the following data and sends to the server over an ajax c
 The `type`, `id`, and `message` are sent from the respective events of pages to this function.
 
 ## What is being logged?
+To start with, every page visit is logged using the `<body onload="tracking()">` call. And any further interaction with the page elements is logged as well.
+Let's see the log events for every page:
+### index.html
+### glycan_search.html
+### protein_search.html
+### glycoprotein_search.html
+### glycan_list.html
+### protein_list.html
+### glycoprotein_list.html
+### glycan_detail.html
+### protein_detail.html
+### glycoprotein_detail.html
+### quick_search.html
+### quick_protein_list.html
+### locus_list.html
+### protein_orthologus.html
+### quick_glycan_list.html
+### contact.html
+### glygen_settings.html (My GlyGen)
+### about.html / resources.html / feedback.html
+
+***
 
 ## javascript error logs
