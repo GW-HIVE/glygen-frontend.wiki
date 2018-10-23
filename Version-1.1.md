@@ -20,8 +20,8 @@ Detailed changelog of version 1.1:
 * Release version display dynamically. 
 * Statistics on the homepage display dynamically.
 * index.html 
-   1. Success - entry page;
-   2. Success - init web services successful;
-   3. Failure - init web services failure.
+  1. Success - entry page;
+  2. Success - init web services successful;
+  3. Failure - init web services failure.
 * Created clickable text example for search pages.
 * Addition of Download option in various formats on List and Detail pages.
