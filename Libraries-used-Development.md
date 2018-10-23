@@ -20,3 +20,5 @@
     https://harvesthq.github.io/chosen/
 9) Data Format: Receives data in JSON format.
     https://www.json.org/
+10) Download.js: to trigger a file download from JavaScript.
+    http://danml.com/download.html
