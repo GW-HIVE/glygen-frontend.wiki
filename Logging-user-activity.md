@@ -14,9 +14,8 @@ Now this is a two step process;
 ### Assigning User ID
 The user is given a choice whether they want their activity on the website to be tracked or not.
 * If the user selects "Allow" then a unique ID is assigned and stored in the localStorage() of the user's browser.
+* If the user doesn't make a choice then the user is assigned "Undecided" as the ID.
 * Else the user is assigned "Anonymous" as an ID.
-
-(When the users have not made a choice they are logged with "Anonymous" ID).
 
 ### Logging activity
 On various events and interactions (mentioned in detail further below) on the webpage `activityTracker()` function is triggered. <br/>
@@ -27,7 +26,7 @@ This function collects the following data and sends to the server over an ajax c
 * "page": current page path after the domain URL
 * "message": This is a message describing a log. It's empty for only page visit logs.
 
-The type, id and message are sent from the respective events to this function.
+The `type`, `id`, and `message` are sent from the respective events of pages to this function.
 
 ## What is being logged?
 
