@@ -41,8 +41,11 @@ Let's see the log events for every page:
 ### protein_list.html
 ### glycoprotein_list.html
 ### glycan_detail.html
+Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
 ### protein_detail.html
+Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
 ### glycoprotein_detail.html
+Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
 ### quick_search.html
 ### quick_protein_list.html
 ### locus_list.html
@@ -50,6 +53,7 @@ Let's see the log events for every page:
 ### quick_glycan_list.html
 ### contact.html
 ### glygen_settings.html (My GlyGen)
+Here the `tracking()` function is not called in the `<body>` tag, instead it's called in a `<script>` tag at the end of the file. This was done because onload call was making some elements of this page to function improperly.
 ### about.html / resources.html / feedback.html
 
 ***
