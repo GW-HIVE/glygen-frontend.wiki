@@ -35,15 +35,60 @@ To start with, every page visit is logged using the `<body onload="tracking()">`
 ### Choice given to the user
 As explained above a choice in a banner at the top of the page is given to the user for being logged.
 * If the user clicks "**Allow**" then the following is sent to the web service: 
-  ```json
+  ```javascript
   {id: "", user: "9ohs3u6dser0r0s3bhenfgq7jbld8tmd", type: "user", page: "index.html", message: "Enabled Logging"}
   ```
 * If the user clicks "**Don't Allow**" then the following is sent to the web service:
-  ```json
+  ```javascript
   {id: "", user: "Anonymous", type: "user", page: "glygen_settings.html", message: "Disabled Logging"}
   ```
 The log events for every page are as follows:
 ### index.html
+#### Home init WS (homepage.js)
+  success is not being explicitly logged as homepage visit is already logged by the `onload` page visit call.
+
+  error:
+  ```javascript
+  {id: "", user: "Anonymous", type: "error", page: "index.html", message: err + ": " + errorThrown + ": home_init WS error"}
+  ```
+
+#### Try Me Questions (try_me.js)
+*  Try me ajax failure
+   ```javascript
+   {id: "", user: "Anonymous", type: "error", page: "index.html", message: "Try me failure"}
+   ```
+
+1. What are the enzymes involved in the biosynthesis of Man5 in human?
+   ```javascript
+   {id: "G55220VL", user: "Anonymous", type: "user", page: "index.html", message: "Try me - Q1 - Man5 BioEnzyme"}
+   ```
+   error:
+   ```javascript
+   {id: "G55220VL", user: "Anonymous", type: "error", page: "index.html", message: "Try me - Q1 - Man5 BioEnzyme: no result found"}
+   ```
+
+2. Which proteins have been shown to bear a bi-antennary fully sialated N-Glycan and which site is this glycan attached to?
+   ```javascript
+   {id: "G73866ZM", user: "Anonymous", type: "user", page: "index.html", message: "Try me - Q2 - bi-antennary fully sialated N-Glycan"}
+   ```
+   error:
+   ```javascript
+   {id: "G73866ZM", user: "Anonymous", type: "error", page: "index.html", message: "Try me - Q2 - bi-antennary fully sialated N-Glycan: no result found"}
+   ```
+
+3. Which glycans might have been synthesized in mouse using Mgat1?
+   ```javascript
+   {id: "", user: "Anonymous", type: "user", page: "index.html", message: "Try me - Q3 - glycans in mouse using MGAT1"}
+   ```
+   no result found on server:
+   ```javascript
+   {id: "", user: "Anonymous", type: "user", page: "index.html", message: "Try me - Q3 - glycans in mouse using MGAT1: no result found"}
+   ```
+   error:
+   ```javascript
+   {id: "", user: "Anonymous", type: "error", page: "index.html", message: "Try me - Q3 - glycans in mouse using MGAT1: "+results.error_code}
+   ```
+
 ### glycan_search.html
 ### protein_search.html
 ### glycoprotein_search.html
