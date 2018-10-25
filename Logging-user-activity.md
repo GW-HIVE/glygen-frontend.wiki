@@ -32,7 +32,17 @@ The `type`, `id`, and `message` are sent from the respective events of pages to 
 
 ## What is being logged?
 To start with, every page visit is logged using the `<body onload="tracking()">` call. And any further interaction with the page elements is logged as well.
-Let's see the log events for every page:
+### Choice given to the user
+As explained above a choice in a banner at the top of the page is given to the user for being logged.
+* If the user clicks "**Allow**" then the following is sent to the web service: 
+  ```json
+  {id: "", user: "9ohs3u6dser0r0s3bhenfgq7jbld8tmd", type: "user", page: "index.html", message: "Enabled Logging"}
+  ```
+* If the user clicks "**Don't Allow**" then the following is sent to the web service:
+  ```json
+  {id: "", user: "Anonymous", type: "user", page: "glygen_settings.html", message: "Disabled Logging"}
+  ```
+The log events for every page are as follows:
 ### index.html
 ### glycan_search.html
 ### protein_search.html
