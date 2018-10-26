@@ -90,6 +90,36 @@ The log events for every page are as follows:
    ```
 
 ### glycan_search.html
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "glycan_search.html", message: ""}
+  ```
+#### Simplified Search
+* Clicking search button
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Performing Simplified Search"}
+   ```
+* Search error:
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Simplified Search: "+results.error_code + " for query={...}"}
+   ```
+* No search result found:
+  ```javascript
+  {id: "", user: "Undecided", type: "user", page: "glycan_search.html", message: "Simplified Search: no result found for query={...}"}
+   ```
+#### Advanced Search
+* Clicking search button
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Performing Advanced Search"}
+   ```
+* Search error:
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Advanced Search: "+results.error_code + " for query={...}"}
+   ```
+* No search result found:
+  ```javascript
+  {id: "", user: "Undecided", type: "user", page: "glycan_search.html", message: "Advanced Search: no result found for query={...}"}
+   ```
 ### protein_search.html
 ### glycoprotein_search.html
 ### glycan_list.html
