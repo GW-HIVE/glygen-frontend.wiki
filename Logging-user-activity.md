@@ -120,6 +120,8 @@ The log events for every page are as follows:
   ```javascript
   {id: "", user: "Undecided", type: "user", page: "glycan_search.html", message: "Advanced Search: no result found for query={...}"}
    ```
+(Successful server response is not logged for search pages as they are redirected to the list page.)
+
 ### protein_search.html
 ### glycoprotein_search.html
 ### glycan_list.html
