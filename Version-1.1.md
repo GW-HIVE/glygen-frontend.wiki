@@ -3,15 +3,19 @@ Detailed changelog of version 1.1:
 * Updated Maven script to support installing code to individual servers (test, beta, prod) and their respective domain_url files.
 * Added Live commenting tool (Pageproofer) for test and beta website.
 * Created a Java program to create JSON key-value file from the excel sheet.
-* Summary table for quick search results
+* Summary table for quick search results.
 * Display names config.js for questions on Quick search
-* modification Json specification for URL and organism section
+* modification JSON specification for URL and organism section
 * modification front-end code according to Json specification for URL and organism section
 * Mockups for Evidence +
 * Sorting for organism dropdown for protein and Glycoprotein and Sorting for Glycan type in glycan search page
 * Created key values excel for Display names.
-* Protein sequence highlight on detail pages.
+* Protein highlight tool for the sequence on detail pages.
 * URL generalization.
+* Reset Functions for Advanced form.
+* Modify and summary section for simple search with navigation to the tab.
+* Empty elements for detail JSON.bug fixing with if a condition for missing parameter.
+* Chosen width issue.
 * Disabled subtype in glycan advanced search.
 * Created simplified search for glycan, protein, and glycoprotein searches.
 * Added headline to detail pages. 
