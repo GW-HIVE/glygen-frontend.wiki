@@ -121,9 +121,79 @@ The log events for every page are as follows:
   {id: "", user: "Undecided", type: "user", page: "glycan_search.html", message: "Advanced Search: no result found for query={...}"}
    ```
 (Successful server response is not logged for search pages as they are redirected to the list page.)
-
 ### protein_search.html
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "glycan_search.html", message: ""}
+  ```
+#### Simplified Search
+* Clicking search button
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Performing Simplified Search"}
+   ```
+* Search error:
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Simplified Search: "+results.error_code + " for query={...}"}
+   ```
+* No search result found:
+  ```javascript
+  {id: "", user: "Undecided", type: "user", page: "glycan_search.html", message: "Simplified Search: no result found for query={...}"}
+   ```
+#### Advanced Search
+* Clicking search button
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Performing Advanced Search"}
+   ```
+* Search error:
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Advanced Search: "+results.error_code + " for query={...}"}
+   ```
+* No search result found:
+  ```javascript
+  {id: "", user: "Undecided", type: "user", page: "glycan_search.html", message: "Advanced Search: no result found for query={...}"}
+   ```
+(Successful server response is not logged for search pages as they are redirected to the list page.)
 ### glycoprotein_search.html
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "glycan_search.html", message: ""}
+  ```
+#### Simplified Search
+* Clicking search button
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Performing Simplified Search"}
+   ```
+* Search error:
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Simplified Search: "+results.error_code + " for query={...}"}
+   ```
+* No search result found:
+  ```javascript
+  {id: "", user: "Undecided", type: "user", page: "glycan_search.html", message: "Simplified Search: no result found for query={...}"}
+   ```
+#### Advanced Search
+* Clicking search button
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Performing Advanced Search"}
+   ```
+* Search error:
+  ```javascript
+  {id: "", user: "Undecided", type: "error", page: "glycan_search.html", message: "Advanced Search: "+results.error_code + " for query={...}"}
+   ```
+* No search result found:
+  ```javascript
+  {id: "", user: "Undecided", type: "user", page: "glycan_search.html", message: "Advanced Search: no result found for query={...}"}
+   ```
+(Successful server response is not logged for search pages as they are redirected to the list page.)
+### Search Ajax errors
+* searchInitFailure() in the utility.js file
+  ```javascript
+  {id: "", user: "Anonymous", type: "error", page: "glycan_search.html", message: err + ": " + errorThrown + ": search_init WS error"}
+  ```
+* ajaxSearchFailure() in the utility.js file
+  ```javascript
+  {id: "", user: "Anonymous", type: "error", page: "glycan_search.html", message: err + ": " + errorThrown}
+  ```
 ### glycan_list.html
 ### protein_list.html
 ### glycoprotein_list.html
