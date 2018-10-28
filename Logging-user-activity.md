@@ -230,7 +230,7 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
   ```
 
 ### glycoprotein_detail.html
-The same as [protein_detail](Logging-user-activity#protein_detail.html) as it calls the same protein_detail.js file. just the page value will be `{..., page: "glycoprotein_detail.html", ...}`
+The same as [protein_detail](Logging-user-activity#protein_detailhtml) as it calls the same protein_detail.js file. just the page value will be `{..., page: "glycoprotein_detail.html", ...}`
 
 ### quick_search.html
 ### quick_protein_list.html
