@@ -216,11 +216,22 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
 
 ### protein_detail.html
 Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
-* 
-* 
+* success / page visit
+  ```javascript
+  {id: uniprot_canonical_ac, user: "Anonymous", type: "user", page: "protein_detail.html", message:"successful response"}
+  ```
+* error code:
+  ```javascript
+  {id: uniprot_canonical_ac, user: "Anonymous", type: "error", page: "protein_detail.html", message: response.error_code}
+  ```
+* Ajax error:
+  ```javascript
+  {id: uniprot_canonical_ac, user: "Anonymous", type: "error", page: "protein_detail.html", message: err + ": " + errorThrown}
+  ```
 
 ### glycoprotein_detail.html
-The same as [protein_detail](Logging-user-activity#protein_detail.html) as it calls the same protein_detail.js file.
+The same as [protein_detail](Logging-user-activity#protein_detail.html) as it calls the same protein_detail.js file. just the page value will be `{..., page: "glycoprotein_detail.html", ...}`
+
 ### quick_search.html
 ### quick_protein_list.html
 ### locus_list.html
