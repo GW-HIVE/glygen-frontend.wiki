@@ -199,10 +199,28 @@ The log events for every page are as follows:
 ### glycoprotein_list.html
 ### glycan_detail.html
 Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
+* success / page visit
+  ```javascript
+  {id: glytoucan_ac, user: "Anonymous", type: "user", page: "glycan_detail.html", message:"successful response"}
+  // example:
+  {id: "G17689DH", user: "Anonymous", type: "user", page: "glycan_detail.html", message: "successful response"}
+  ```
+* error code:
+  ```javascript
+  {id: glytoucan_ac, user: "Anonymous", type: "error", page: "glycan_detail.html", message: response.error_code}
+  ```
+* Ajax error:
+  ```javascript
+  {id: glytoucan_ac, user: "Anonymous", type: "error", page: "glycan_detail.html", message: err + ": " + errorThrown}
+  ```
+
 ### protein_detail.html
 Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
+* 
+* 
+
 ### glycoprotein_detail.html
-Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
+The same as [protein_detail](Logging-user-activity#protein_detail.html) as it calls the same protein_detail.js file.
 ### quick_search.html
 ### quick_protein_list.html
 ### locus_list.html
@@ -221,6 +239,15 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
 * Ajax response error
   ```javascript
   {id: "", user: "Anonymous", type: "error", page: "contact.html", message: err + ": " + errorThrown}
+  ```
+### download for all list and detail pages
+* download success
+  ```javascript
+  {id: detail_ID/list_ID, user: "Anonymous", type: "user", page: "glycan_detail.html", message: "successful download"}
+  ```
+* error:
+  ```javascript
+  {id: detail_ID/list_ID, user: "Anonymous", type: "error", page: "protein_list.html", message: "Download error: "+ error_code_message}
   ```
 
 ### glygen_settings.html (My GlyGen)
