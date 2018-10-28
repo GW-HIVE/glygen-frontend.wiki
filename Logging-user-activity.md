@@ -211,6 +211,7 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
 ### contact.html
 ### glygen_settings.html (My GlyGen)
 Here the `tracking()` function is not called in the `<body>` tag, instead it's called in a `<script>` tag at the end of the file. This was done because onload call was making some elements of this page to function improperly.
+* The toggle button logs the messages the same as the [choice option in the banner](Logging-user-activity#choice-given-to-the-user)
 ### about.html / resources.html / feedback.html
 
 ***
