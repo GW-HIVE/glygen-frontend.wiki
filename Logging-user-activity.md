@@ -211,7 +211,9 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
   ```
 * Ajax error:
   ```javascript
-  {id: glytoucan_ac, user: "Anonymous", type: "error", page: "glycan_detail.html", message: err + ": " + errorThrown}
+  {id: glytoucan_ac, user: "Anonymous", type: "error", page: "glycan_detail.html", message: err + ": " + response_error_message}
+  // example:
+  {id: "G72373YW9", user: "Anonymous", type: "error", page: "glycan_detail.html", message: "500: non-existent-record"}
   ```
 
 ### protein_detail.html
@@ -226,17 +228,121 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
   ```
 * Ajax error:
   ```javascript
-  {id: uniprot_canonical_ac, user: "Anonymous", type: "error", page: "protein_detail.html", message: err + ": " + errorThrown}
+  {id: uniprot_canonical_ac, user: "Anonymous", type: "error", page: "protein_detail.html", message: err + ": " + response_error_message}
   ```
 
 ### glycoprotein_detail.html
 The same as [protein_detail](Logging-user-activity#protein_detailhtml) as it calls the same protein_detail.js file. just the page value will be `{..., page: "glycoprotein_detail.html", ...}`
 
 ### quick_search.html
+
 ### quick_protein_list.html
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: ""}
+  ```
+* Success
+  ```javascript
+  {id: "c206386ebc720a6f3dbe70d3e623267f", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: "successful response "+ question +" (page: 1, sort: protein_name, dir: asc, limit: 10)"}
+  ```
+* Modify search
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: "edit search"}
+  ```
+* Sorting the table
+  ```javascript
+  {id: "c206386ebc720a6f3dbe70d3e623267f", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: "sort: "+ sort}
+  ```
+* changing table pages
+  ```javascript
+  {id: "15dd9e3e1e0c598bb451a52be9ef140e", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: "page: 2"}
+  ```
+* Changing rows per page limit
+  ```javascript
+  {id: "15dd9e3e1e0c598bb451a52be9ef140e", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: "page limit: 50"}
+  ```
+(These sort and change events are followed by a success or error log.)
+* error_code
+  ```javascript
+  {id: list_id, user: "Anonymous", type: "error", page: "quick_protein_list.html", message: "error code: " + data.code +" (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
+  ```
+* error
+  ```javascript
+  {id: list_id, user: "Anonymous", type: "error", page: "quick_protein_list.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
+  ```
+
 ### locus_list.html
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "locus_list.html", message: ""}
+  ```
+* Success
+  ```javascript
+  {id: "dc6c48316a12e3f4a3bcb0bd4b9e0d76", user: "Anonymous", type: "user", page: "locus_list.html", message: "successful response QUESTION_3 (page: 1, sort: uniprot_canonical_ac, dir: desc, limit: 10)"}
+  ```
+* detail [+] click of every row in the list.
+  ```javascript
+  {id: "dc6c48316a12e3f4a3bcb0bd4b9e0d76", user: "Anonymous", type: "user", page: "locus_list.html", message: "Detail view of Q9H553-1"}
+  ```
+* Modify search
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "locus_list.html", message: "edit search"}
+  ```
+* error_code
+  ```javascript
+  {id: list_id, user: "Anonymous", type: "error", page: "locus_list.html", message: "error code: " + data.code +" (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
+  ```
+* error
+  ```javascript
+  {id: list_id, user: "Anonymous", type: "error", page: "locus_list.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
+  ```
+
 ### protein_orthologus.html
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "protein_orthologus.html", message: ""}
+  ```
+* Success
+  ```javascript
+  {id: "c206386ebc720a6f3dbe70d3e623267f", user: "Anonymous", type: "user", page: "protein_orthologus.html", message: "successful response "+ question +" (page: 1, sort: protein_name, dir: asc, limit: 10)"}
+  ```
+* Modify search
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "protein_orthologus.html", message: "edit search"}
+  ```
+* error_code
+  ```javascript
+  {id: list_id, user: "Anonymous", type: "error", page: "protein_orthologus.html", message: "error code: " + data.code +" (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
+  ```
+* error
+  ```javascript
+  {id: list_id, user: "Anonymous", type: "error", page: "protein_orthologus.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
+  ```
+
 ### quick_glycan_list.html
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "quick_glycan_list.html", message: ""}
+  ```
+* Success
+  ```javascript
+  {id: "c206386ebc720a6f3dbe70d3e623267f", user: "Anonymous", type: "user", page: "quick_glycan_list.html", message: "successful response "+ question +" (page: 1, sort: mass, dir: undefined, limit: 10)"}
+  ```
+* error_code
+  ```javascript
+  {id: list_id, user: "Anonymous", type: "error", page: "quick_glycan_list.html", message: "error code: " + data.code +" (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
+  ```
+* error
+  ```javascript
+  {id: list_id, user: "Anonymous", type: "error", page: "quick_glycan_list.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
+  // example: 
+  {id: "c206386ebc720a6f3dlbe70d3e623267f", user: "Anonymous", type: "error", page: "quick_glycan_list.html", message: "500: non-existent-search-results (page: 1, sort: mass, dir: undefined, limit: 10)"}
+  ```
+* Modify search
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "quick_glycan_list.html", message: "edit search"}
+  ```
+
 ### contact.html
 * Page visit log
   ```javascript
