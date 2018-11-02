@@ -43,7 +43,7 @@ As explained above a choice in a banner at the top of the page is given to the u
   {id: "", user: "Anonymous", type: "user", page: "glygen_settings.html", message: "Disabled Logging"}
   ```
 The log events for every page are as follows:
-### index.html
+### 1. index.html
 #### Home init WS (homepage.js)
   success is not being explicitly logged as homepage visit is already logged by the `onload` page visit call.
 
@@ -89,7 +89,7 @@ The log events for every page are as follows:
    {id: "", user: "Anonymous", type: "error", page: "index.html", message: "Try me - Q3 - glycans in mouse using MGAT1: "+results.error_code}
    ```
 
-### glycan_search.html
+### 2. glycan_search.html
 * Page visit log
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "glycan_search.html", message: ""}
@@ -121,7 +121,7 @@ The log events for every page are as follows:
   {id: "", user: "Undecided", type: "user", page: "glycan_search.html", message: "Advanced Search: no result found for query={...}"}
    ```
 (Successful server response is not logged for search pages as they are redirected to the list page.)
-### protein_search.html
+### 3. protein_search.html
 * Page visit log
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "protein_search.html", message: ""}
@@ -153,7 +153,7 @@ The log events for every page are as follows:
   {id: "", user: "Undecided", type: "user", page: "protein_search.html", message: "Advanced Search: no result found for query={...}"}
    ```
 (Successful server response is not logged for search pages as they are redirected to the list page.)
-### glycoprotein_search.html
+### 4. glycoprotein_search.html
 * Page visit log
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "glycoprotein_search.html", message: ""}
@@ -185,7 +185,7 @@ The log events for every page are as follows:
   {id: "", user: "Undecided", type: "user", page: "glycoprotein_search.html", message: "Advanced Search: no result found for query={...}"}
    ```
 (Successful server response is not logged for search pages as they are redirected to the list page.)
-### All Search pages Ajax errors
+### 5. All Search pages Ajax errors
 * searchInitFailure() in the utility.js file
   ```javascript
   {id: "", user: "Anonymous", type: "error", page: "glycan_search.html", message: err + ": " + errorThrown + ": search_init WS error"}
@@ -194,10 +194,10 @@ The log events for every page are as follows:
   ```javascript
   {id: "", user: "Anonymous", type: "error", page: "protein_search.html", message: err + ": " + errorThrown}
   ```
-### glycan_list.html
-### protein_list.html
-### glycoprotein_list.html
-### glycan_detail.html
+### 6. glycan_list.html
+### 7. protein_list.html
+### 8. glycoprotein_list.html
+### 9. glycan_detail.html
 Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
 * success / page visit
   ```javascript
@@ -216,7 +216,7 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
   {id: "G72373YW9", user: "Anonymous", type: "error", page: "glycan_detail.html", message: "500: non-existent-record"}
   ```
 
-### protein_detail.html
+### 10. protein_detail.html
 Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
 * success / page visit
   ```javascript
@@ -231,12 +231,12 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
   {id: uniprot_canonical_ac, user: "Anonymous", type: "error", page: "protein_detail.html", message: err + ": " + response_error_message}
   ```
 
-### glycoprotein_detail.html
-The same as [protein_detail](Logging-user-activity#protein_detailhtml) as it calls the same protein_detail.js file. just the page value will be `{..., page: "glycoprotein_detail.html", ...}`
+### 11. glycoprotein_detail.html
+The same as [protein_detail](Logging-user-activity#10-protein_detailhtml) as it calls the same protein_detail.js file. just the page value will be `{..., page: "glycoprotein_detail.html", ...}`
 
-### quick_search.html
+### 12. quick_search.html
 
-### quick_protein_list.html
+### 13. quick_protein_list.html
 * Page visit log
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: ""}
@@ -271,7 +271,7 @@ The same as [protein_detail](Logging-user-activity#protein_detailhtml) as it cal
   {id: list_id, user: "Anonymous", type: "error", page: "quick_protein_list.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
   ```
 
-### locus_list.html
+### 14. locus_list.html
 * Page visit log
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "locus_list.html", message: ""}
@@ -297,7 +297,7 @@ The same as [protein_detail](Logging-user-activity#protein_detailhtml) as it cal
   {id: list_id, user: "Anonymous", type: "error", page: "locus_list.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
   ```
 
-### protein_orthologus.html
+### 15. protein_orthologus.html
 * Page visit log
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "protein_orthologus.html", message: ""}
@@ -319,7 +319,7 @@ The same as [protein_detail](Logging-user-activity#protein_detailhtml) as it cal
   {id: list_id, user: "Anonymous", type: "error", page: "protein_orthologus.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
   ```
 
-### quick_glycan_list.html
+### 16. quick_glycan_list.html
 * Page visit log
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "quick_glycan_list.html", message: ""}
@@ -343,7 +343,7 @@ The same as [protein_detail](Logging-user-activity#protein_detailhtml) as it cal
   {id: "", user: "Anonymous", type: "user", page: "quick_glycan_list.html", message: "edit search"}
   ```
 
-### contact.html
+### 17. contact.html
 * Page visit log
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "contact.html", message: ""}
@@ -357,7 +357,7 @@ The same as [protein_detail](Logging-user-activity#protein_detailhtml) as it cal
   ```javascript
   {id: "", user: "Anonymous", type: "error", page: "contact.html", message: err + ": " + errorThrown}
   ```
-### download for all list and detail pages
+### 18. download for all list and detail pages
 * download success
   ```javascript
   {id: detail_ID/list_ID, user: "Anonymous", type: "user", page: "glycan_detail.html", message: "successful download"}
@@ -367,10 +367,10 @@ The same as [protein_detail](Logging-user-activity#protein_detailhtml) as it cal
   {id: detail_ID/list_ID, user: "Anonymous", type: "error", page: "protein_list.html", message: "Download error: "+ error_code_message}
   ```
 
-### glygen_settings.html (My GlyGen)
+### 19. glygen_settings.html (My GlyGen)
 Here the `tracking()` function is not called in the `<body>` tag, instead it's called in a `<script>` tag at the end of the file. This was done because onload call was making some elements of this page to function improperly.
 * The toggle button logs the messages the same as the [choice option in the banner](Logging-user-activity#choice-given-to-the-user)
-### about.html / resources.html / feedback.html
+### 20. about.html / resources.html / feedback.html
 Page visit log
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "about.html", message: ""}
