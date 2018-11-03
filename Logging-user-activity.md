@@ -217,6 +217,7 @@ The log events for every page are as follows:
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "glycan_list.html", message: "edit search"}
   ```
+* [pagination table logs](Logging-user-activity#all-list-pages-pagination)
 
 ### 7. protein_list.html
 This is the same as above glycan_list.html with `{..., "page": "protein_list.html"}`.
@@ -298,15 +299,6 @@ The same as [protein_detail](Logging-user-activity#10-protein_detailhtml) as it 
   ```javascript
   {id: "c206386ebc720a6f3dbe70d3e623267f", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: "sort: "+ sort}
   ```
-* changing table pages
-  ```javascript
-  {id: "15dd9e3e1e0c598bb451a52be9ef140e", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: "page: 2"}
-  ```
-* Changing rows per page limit
-  ```javascript
-  {id: "15dd9e3e1e0c598bb451a52be9ef140e", user: "Anonymous", type: "user", page: "quick_protein_list.html", message: "page limit: 50"}
-  ```
-(These sort and change events are followed by a success or error log.)
 * error_code
   ```javascript
   {id: list_id, user: "Anonymous", type: "error", page: "quick_protein_list.html", message: "error code: " + data.code +" (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
@@ -315,6 +307,7 @@ The same as [protein_detail](Logging-user-activity#10-protein_detailhtml) as it 
   ```javascript
   {id: list_id, user: "Anonymous", type: "error", page: "quick_protein_list.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
   ```
+* [pagination table logs](Logging-user-activity#all-list-pages-pagination)
 
 ### 14. locus_list.html
 * Page visit log
@@ -341,6 +334,7 @@ The same as [protein_detail](Logging-user-activity#10-protein_detailhtml) as it 
   ```javascript
   {id: list_id, user: "Anonymous", type: "error", page: "locus_list.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
   ```
+* [pagination table logs](Logging-user-activity#all-list-pages-pagination)
 
 ### 15. protein_orthologus.html
 * Page visit log
@@ -363,6 +357,7 @@ The same as [protein_detail](Logging-user-activity#10-protein_detailhtml) as it 
   ```javascript
   {id: list_id, user: "Anonymous", type: "error", page: "protein_orthologus.html", message: err + ": " + response_error_code_message + " (page: "+ page+", sort: "+ sort+", dir: "+ dir+", limit: "+ limit +")"}
   ```
+* [pagination table logs](Logging-user-activity#all-list-pages-pagination)
 
 ### 16. quick_glycan_list.html
 * Page visit log
@@ -387,6 +382,7 @@ The same as [protein_detail](Logging-user-activity#10-protein_detailhtml) as it 
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "quick_glycan_list.html", message: "edit search"}
   ```
+* [pagination table logs](Logging-user-activity#all-list-pages-pagination)
 
 ### 17. contact.html
 * Page visit log
