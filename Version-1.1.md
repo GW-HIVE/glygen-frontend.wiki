@@ -18,6 +18,9 @@ Detailed changelog of version 1.1:
 * Chosen width issue.
 * Disabled subtype in glycan advanced search.
 * Created simplified search for glycan, protein, and glycoprotein searches.
+  1. Clickable text example;
+  2. Submit on enter;
+  3. Dynamic placeholder display.
 * Added headline to detail pages. 
 * Sticky footer.
 * Header dropdown to the front in FileZilla. 
