@@ -281,6 +281,10 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
 The same as [protein_detail](Logging-user-activity#10-protein_detailhtml) as it calls the same protein_detail.js file. just the page value will be `{..., page: "glycoprotein_detail.html", ...}`
 
 ### 12. quick_search.html
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "quick_search.html", message: "page access"}
+  ```
 
 ### 13. quick_protein_list.html
 * Page visit log
