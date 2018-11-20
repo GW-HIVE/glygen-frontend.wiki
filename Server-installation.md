@@ -78,3 +78,13 @@ Steps for deploying source code to a server with maven script.
   ```
 
 That's it, you are done.
+
+## Installation phases
+* **During Development phase:**
+  Production and Beta have the code from the last version branch. Test has the code from the master.
+
+* **During Test phase:**
+  Production has the code from the last version branch. Test and Beta have the code from the master.
+
+* **Release:**
+  A new branch is created. Production and Beta get the code from the branch. Test remains master.
