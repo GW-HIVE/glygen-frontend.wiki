@@ -1,3 +1,7 @@
+## Version 1.2
+* ...
+
+For a detailed description of all changes see [here](Version-1.2)
 
 ## Version 1.1
 * ...
