@@ -34,3 +34,4 @@ Detailed changelog of version 1.1:
 * Addition of Download option in various formats on List and Detail pages.
 * Github wiki page explaining how we do activity logging.
 * Error on list page now redirects back to the previous page.
+* Better error handling and proper display of errors. Use of http error headers.
