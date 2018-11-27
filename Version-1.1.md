@@ -17,7 +17,7 @@ Detailed changelog of version 1.1:
 * Empty elements for detail JSON.bug fixing with if a condition for missing parameter.
 * Chosen width issue.
 * Disabled subtype in glycan advanced search.
-* Created simplified search for glycan, protein, and glycoprotein searches.
+* Created simplified search, advanced search, and tutorials for glycan, protein, and glycoprotein searches.
   1. Clickable text example;
   2. Submit on enter;
   3. Dynamic placeholder display.
@@ -31,8 +31,10 @@ Detailed changelog of version 1.1:
   2. Success - init web services successful;
   3. Failure - init web services failure.
 * Created clickable text example for search pages.
-* Table sorting default order
+* Table sorting default order.
 * Addition of Download option in various formats on List and Detail pages.
 * Github wiki page explaining how we do activity logging.
 * Error on list page now redirects back to the previous page.
 * Better error handling and proper display of errors. Use of http error headers.
+* Added "Clear Fields" button to the advanced search. 
+* Version dates display in FileZilla.
