@@ -18,6 +18,7 @@ For a detailed description of all changes see [here](Version-1.2)
 * Error on list page now redirects back to the previous page.
 * Glycan subtype displayed when glycan type is selected in glycan search.
 * Removed sequence type dropdown in glycoprotein search.
+* Added Beta testing button to the header.
 
 For a detailed description of all changes see [here](Version-1.1)
 
