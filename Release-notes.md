@@ -1,4 +1,8 @@
 ## Version 1.2
+* ...
+For a detailed description of all changes see [here](Version-1.2)
+
+## Version 1.1
 * Summary table for quick search results.
 * Protein highlight tool for the sequence on detail pages.
 * URL generalization.
@@ -14,11 +18,6 @@
 * Error on list page now redirects back to the previous page.
 * Glycan subtype displayed when glycan type is selected in glycan search.
 * Removed sequence type dropdown in glycoprotein search.
-
-For a detailed description of all changes see [here](Version-1.2)
-
-## Version 1.1
-* ...
 
 For a detailed description of all changes see [here](Version-1.1)
 
