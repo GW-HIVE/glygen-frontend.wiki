@@ -1,8 +1,24 @@
 # Releasing the code to GitHub public repository
+[![public repo](https://img.shields.io/badge/repo-public-brightgreen.svg)](https://github.com/glygener/glygen-frontend)
+[![private repo](https://img.shields.io/badge/repo-private-yellowgreen.svg)](https://github.com/GW-HIVE/glygen-frontend/tree/master/Front-End)
 ## Public GitHub repository credentials
 * URL - https://github.com/glygener
 * Username - glygener
 * Email - myglygen@gmail.com
 * password - GlyGenu01 (i.e. zero one)
 
-## 
+## Moving the code to the public repository
+* Checkout the branch: On the `GW-HIVE/glygen-frontend` (private) repository switch to the branch you wish to release.
+* copy the src folder in the `glygen-frontend/Front-End/` to `glygener/glygen-frontend/`.
+* commit the changes as "added ver x.x" to this `glygener` public repository.
+
+## Updating release notes
+* Just copy the release notes in `https://github.com/glygener/glygen-frontend/wiki/Release-notes` from our private repository wiki to that of the [public repository](https://github.com/glygener/glygen-frontend/wiki/Release-notes).
+* Also create and/or update the version wiki page. (for ex.: `https://github.com/glygener/glygen-frontend/wiki/Version-1.1`)
+
+## Release tag creation
+* Make sure to do this at the last step.
+* Under `https://github.com/GW-HIVE/glygen-frontend/releases`, click on "Draft a new release".
+* Select the appropriate target branch for tag creation.
+* Keep the same name for tag version and release title. (for ex.: `v1.1.1`)
+* Similarly create release tag in the public repository `https://github.com/glygener/glygen-frontend/releases`.
