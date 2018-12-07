@@ -248,7 +248,7 @@ This is the same as above glycan_list.html with `{..., "page": "glycoprotein_lis
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "glycan_detail.html", message: ""}
   ```
-* success / page visit
+* success
   ```javascript
   {id: glytoucan_ac, user: "Anonymous", type: "user", page: "glycan_detail.html", message:"successful response"}
   // example:
@@ -270,7 +270,7 @@ This is the same as above glycan_list.html with `{..., "page": "glycoprotein_lis
   ```javascript
   {id: "", user: "Anonymous", type: "user", page: "protein_detail.html", message: ""}
   ```
-* success / page visit
+* success
   ```javascript
   {id: uniprot_canonical_ac, user: "Anonymous", type: "user", page: "protein_detail.html", message:"successful response"}
   ```
