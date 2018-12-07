@@ -244,7 +244,10 @@ This is the same as above glycan_list.html with `{..., "page": "glycoprotein_lis
   ```
 
 ### 9. glycan_detail.html
-Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "glycan_detail.html", message: ""}
+  ```
 * success / page visit
   ```javascript
   {id: glytoucan_ac, user: "Anonymous", type: "user", page: "glycan_detail.html", message:"successful response"}
@@ -263,7 +266,10 @@ Here the `tracking()` function is not called in the `<body>` tag. Activity is lo
   ```
 
 ### 10. protein_detail.html
-Here the `tracking()` function is not called in the `<body>` tag. Activity is logged in the success or error functions of the js file.
+* Page visit log
+  ```javascript
+  {id: "", user: "Anonymous", type: "user", page: "protein_detail.html", message: ""}
+  ```
 * success / page visit
   ```javascript
   {id: uniprot_canonical_ac, user: "Anonymous", type: "user", page: "protein_detail.html", message:"successful response"}
