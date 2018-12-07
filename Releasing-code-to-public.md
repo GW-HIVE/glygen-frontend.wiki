@@ -9,8 +9,22 @@
 
 ## Moving the code to the public repository
 * Checkout the branch: On the `GW-HIVE/glygen-frontend` (private) repository switch to the branch you wish to release.
-* copy the src folder in the `glygen-frontend/Front-End/` to `glygener/glygen-frontend/`.
+  ```bash
+  # if using terminal then use the below command
+  git checkout ver_1.1
+  ```
+* Open new terminal in the `glygener/glygen-frontend/` directory and pull changes:
+  ```bash
+  git pull
+  ```
+* copy the 'src' folder in the `glygen-frontend/Front-End/` to `glygener/glygen-frontend/`.
 * commit the changes as "added ver x.x" to this `glygener` public repository.
+  ```bash
+  git add .
+  git commit -m "added ver_1.1"
+  git push
+  git status
+  ```
 
 ## Updating release notes
 * Just copy the release notes in `https://github.com/glygener/glygen-frontend/wiki/Release-notes` from our private repository wiki to that of the [public repository](https://github.com/glygener/glygen-frontend/wiki/Release-notes).
