@@ -432,7 +432,7 @@ Page visit log
 ## javascript error logs
 A window.onerror() function logs error cases occuring due to syntax or code errors in the front-end JavaScript. (Mozilla Firefox gives the best description and location of error).
 
-```json
+```javascript
 {id: "", user: "Anonymous", type: "error", page: "index.html", message: "JS Error: " + msg + "\nurl: " + url + "\nline: " + line}
 // example:
 {id: "", user: "Anonymous", type: "error", page: "resources.html", message: "JS Error: ReferenceError: ws_base is not defined\nurl: http://localhost:8888/glygen-frontend/Front-End/src/js/ws_url.js\nline: 13"}
