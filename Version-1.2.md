@@ -10,4 +10,5 @@ Detailed changelog of version 1.2:
 * Implementation of global search functionality (beta stage).
 * Small bug fixes for activity tracking on the disclaimer, privacy_policy pages.
 * Minor bug fix on the index and contact page.
+* Fixed Web Service call loading issues for Internet Explorer browser.
 
