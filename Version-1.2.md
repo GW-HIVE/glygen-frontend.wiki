@@ -4,7 +4,7 @@ Detailed changelog of version 1.2:
 * A new team members added to about us page.
 * Added helpful links to find my accession numbers or IDs with hover tooltips under every input field in every search pages. 
 * Added a motif detail page which can be accessed by clicking on one of the motif's links in the glycan detail page. 
-* implementation of global search functionality (beta stage).
-* small bug fixes for activity tracking on the disclaimer, privacy_policy pages.
-* minor bug fix on the index and contact page.
+* Implementation of global search functionality (beta stage).
+* Small bug fixes for activity tracking on the disclaimer, privacy_policy pages.
+* Minor bug fix on the index and contact page.
 
