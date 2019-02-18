@@ -22,6 +22,7 @@ For a detailed description of all changes see [here](Version-1.2)
 * Improved error handling.
 * Added link to the Beta server to the header.
 * Several text updates, bug fixes, and improvements. 
+* The blue border around the selected question in the quick search page indicates that user came from the home page.
 
 For a detailed description of all changes see [here](Version-1.1)
 
