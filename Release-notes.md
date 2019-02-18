@@ -7,6 +7,7 @@
 * Implementation of global search functionality (beta stage).
 * Added links on the disclaimer, privacy_policy pages to GitHub explaining how we tracking user activity.
 * Updated Evidence display by adding color badge with the data number. 
+* A new "GlyGen Funding" section in about us page.  
 
 
 For a detailed description of all changes see [here](Version-1.2)
