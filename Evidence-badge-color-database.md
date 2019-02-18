@@ -43,3 +43,6 @@
 * BioXpress: #7f989a;
 
 ![BioXpress](https://user-images.githubusercontent.com/35499334/51931119-14bff080-23ca-11e9-855a-856d46f584bd.png)
+
+
+![omim](https://user-images.githubusercontent.com/35499334/52964659-d7b7a000-3370-11e9-8201-859c53e7e732.png)
