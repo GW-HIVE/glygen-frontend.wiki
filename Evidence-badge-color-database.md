@@ -1,4 +1,4 @@
-* GlycomeDB: #a06868;
+``* GlycomeDB: #a06868;
 
 ![GlycomeDB](https://user-images.githubusercontent.com/35499334/51931122-14bff080-23ca-11e9-85d2-ae4463442b00.png)
 
@@ -27,7 +27,7 @@
 ![Ensembl Transcript](https://user-images.githubusercontent.com/35499334/51931121-14bff080-23ca-11e9-9e96-f4c4f7361263.png)
 
 * OMIM: #7a73d5;
-
+![omim](https://user-images.githubusercontent.com/35499334/52964414-3a5c6c00-3370-11e9-9775-778a26a2360d.png)
 
 * BioMuta: #7975af;
 
@@ -40,5 +40,7 @@
 * BioXpress: #7f989a;
 
 ![BioXpress](https://user-images.githubusercontent.com/35499334/51931119-14bff080-23ca-11e9-855a-856d46f584bd.png)
+
+
 
 
