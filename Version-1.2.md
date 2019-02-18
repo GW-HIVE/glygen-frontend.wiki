@@ -12,5 +12,6 @@ Detailed changelog of version 1.2:
 * Implementation error validation for simple search
 * Implementation of motif detail page which can be accessed by clicking on one of the motif's links in the glycan detail page. 
 * Bug fix on the Protein detail page.
+* A new "GlyGen Funding" section in about us page. 
 
 
