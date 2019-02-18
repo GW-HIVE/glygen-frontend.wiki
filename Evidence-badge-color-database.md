@@ -28,11 +28,8 @@
 
 * OMIM: #7a73d5;
 
-![omim](https://user-images.githubusercontent.com/35499334/52964414-3a5c6c00-3370-11e9-9775-778a26a2360d.png)
+![omim](https://user-images.githubusercontent.com/35499334/52968492-57e30300-337b-11e9-8236-cf424d665163.png)
 
-
-![OMIM](https://user-images.githubusercontent.com/35499334/52964659-d7b7a000-3370-11e9-8201-859c53e7e732.png)
-* BioMuta: #7975af;
 
 ![BioMuta](https://user-images.githubusercontent.com/35499334/51931118-14bff080-23ca-11e9-8098-f349d5b04fbf.png)
 
@@ -45,4 +42,3 @@
 ![BioXpress](https://user-images.githubusercontent.com/35499334/51931119-14bff080-23ca-11e9-855a-856d46f584bd.png)
 
 
-![omim](https://user-images.githubusercontent.com/35499334/52964659-d7b7a000-3370-11e9-8201-859c53e7e732.png)
