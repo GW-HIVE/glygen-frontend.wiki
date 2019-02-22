@@ -14,4 +14,5 @@ Detailed changelog of version 1.2:
 * Bug fix on the Protein detail page.
 * A new "GlyGen Funding" section in about us page. 
 * The blue border around the selected question in the quick search page indicates that user came from the home page.
+* Search query modifications. 
 
