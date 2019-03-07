@@ -1,1 +1,1 @@
-Detailed changelog of version 1.2:
+Detailed changelog of version 1.3:
