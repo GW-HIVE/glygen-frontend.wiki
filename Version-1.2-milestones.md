@@ -11,4 +11,4 @@
 * Mon 25th of February till Mon 4th of March: Second Beta test phase.
   * Beta Server.
   * Feedback till Thu 28th of February.
-* Mon 4th of March: Release.
+* Mon 4th of March: Release. The actual release was March 6th.
