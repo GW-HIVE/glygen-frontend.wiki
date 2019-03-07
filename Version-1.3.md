@@ -1,0 +1,1 @@
+Detailed changelog of version 1.2:
