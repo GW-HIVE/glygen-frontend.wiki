@@ -36,3 +36,5 @@
 * Select the appropriate target branch for tag creation.
 * Keep the same name for tag version and release title. (for ex.: `v1.1.1`)
 * Similarly create release tag in the public repository `https://github.com/glygener/glygen-frontend/releases`.
+
+{Note: **important** - do not keep tag name same as the branch name}
