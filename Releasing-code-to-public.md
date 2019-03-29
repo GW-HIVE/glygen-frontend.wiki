@@ -18,12 +18,28 @@
   git pull
   ```
 * copy the 'src' folder in the `glygen-frontend/Front-End/` to `glygener/glygen-frontend/`.
+
 * commit the changes as "added ver x.x" to this `glygener` public repository.
   ```bash
   git add .
   git commit -m "added ver_1.1"
   git push
   git status
+  ```
+
+## To set repository-specific username/email configuration
+* From the command line, change into the repository directory.
+* Set your username:
+  ```bash
+  git config user.name "glygener"
+  ```
+* Set your email address:
+  ```bash
+  git config user.email "myglygen@gmail.com"
+  ```
+* Verify your configuration by displaying your configuration file:
+  ```bash
+  cat .git/config
   ```
 
 ## Updating release notes
