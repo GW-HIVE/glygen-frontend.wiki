@@ -8,3 +8,5 @@ Detailed changelog of version 1.3:
 * added feedback widget on each dynamic page with contact API.
 * added gene location publication and RefSeq summary to protein detail.
 * try me search summary modify works appropriately.
+* common ajax failure methods in the utility.js file.
+* modify_search / breadcrumbs lead to a proper search page (eg. Global search page when you come to a List page from there).
