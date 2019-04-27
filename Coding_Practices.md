@@ -14,4 +14,9 @@ function populateFromKeyValueStore(controlId, key, prefix, suffix, contentsIndex
 }
 ```
 
-The original method is very much correct but our old friend IE has some issue compiling it, so instead of setting default values in the function parameter, set them inside the function as described above
+The original method is very much correct but our old friend IE has some issue compiling it, so instead of setting default values in the function parameter, set them inside the function as described above.
+
+### 2. Error callback function for ajax call
+These functions are in `utility.js` file.
+* For all List page errors call: `ajaxListFailure()`.
+* For all other pages call: `ajaxFailure()`.
