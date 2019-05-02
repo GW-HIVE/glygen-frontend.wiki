@@ -10,3 +10,4 @@ Detailed changelog of version 1.3:
 * try me search summary modify works appropriately.
 * common ajax failure methods in the utility.js file.
 * modify_search / breadcrumbs lead to a proper search page (eg. Global search page when you come to a List page from there).
+* Replaced pop up alert messages with inline alert messages in search pages and quick search.
