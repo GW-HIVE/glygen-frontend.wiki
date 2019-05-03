@@ -13,4 +13,4 @@ Detailed changelog of version 1.3:
 * Replaced pop up alert messages with inline alert messages in search pages and quick search.
 * Added help tooltip next to each label in search pages.
 * Added progress bar to the feedback page.
-*  Changed GlyTouCan Accession to Glycan Accession.
+* Changed GlyTouCan Accession to Glycan Accession.
