@@ -14,3 +14,4 @@ Detailed changelog of version 1.3:
 * Added help tooltip next to each label in search pages.
 * Added progress bar to the feedback page.
 * Changed GlyTouCan Accession to Glycan Accession.
+* Fixed map image on mobile in about us page.
