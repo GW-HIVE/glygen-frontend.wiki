@@ -15,3 +15,4 @@ Detailed changelog of version 1.3:
 * Added progress bar to the feedback page.
 * Changed GlyTouCan Accession to Glycan Accession.
 * Fixed map image on mobile in about us page.
+* Updated team members in About us page.
