@@ -15,3 +15,7 @@ Detailed changelog of version 1.3 (Release date: 6 June 2019):
 * Added progress bar to the feedback page.
 * Corrected map image for mobile in about us page.
 * Updated team members in About us page.
+* Fixed issue in header dropdown menu on hover alignment
+* Fixed summary table alignment in list pages across different browsers.
+* Designed MediaWiki pages for glygen.ccrc.org.
+* Created multiple templates for MediaWiki.
