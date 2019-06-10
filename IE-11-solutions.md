@@ -18,4 +18,5 @@ Updated class to `.table {
     margin-right: auto;
     width: 50%;
 }`
+ebad27fe65f78c1b543ca8103c15033bd79ea15f
 ***
