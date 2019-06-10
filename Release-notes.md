@@ -18,6 +18,10 @@ For a detailed description of all changes see [here](Version-1.3)
 * Added map image for mobile view in about us page.
 * New team members in About us page.
 * Multiple bags fixes and text changes.
+* Fixed issue in header dropdown menu on hover alignment
+* Fixed summary table alignment in list pages across different browsers.
+* Designed MediWiki pages for glygen.ccrc.org.
+* Created multiple templates for MediaWiki.
 
 For a detailed description of all changes see [here](Version-1.3)
 
