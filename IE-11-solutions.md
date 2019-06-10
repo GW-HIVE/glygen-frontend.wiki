@@ -30,3 +30,12 @@ After: `.table {
 
 commit ebad27fe65f78c1b543ca8103c15033bd79ea15f
 ***
+
+* Intl.NumberFormat().formatToParts() is not supported in IE 11.
+
+* IE 11 does not add file extensions based on MIME types for downloaded files.
+
+* IE 11 does not support window.location.pathname.includes() function. We need to use 
+  window.location.pathname.indexOf() as work around.
+
+* In IE 11, if no link is specified for href attribute of <a> element then it should be specified as href="#". 
