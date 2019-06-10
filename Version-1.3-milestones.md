@@ -12,3 +12,4 @@
   * Beta Server.
   * Feedback till Thu 30th of May.
 * Mon 3d of June: Release.   
+Final release date June 7th 2019.
