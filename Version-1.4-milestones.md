@@ -1,14 +1,14 @@
 * Mon 10th of June till Fri 9th of August: That is Development phase.
-* Mon 12th of May till Mon 19th of May: First Test phase - GWU and UGA.
+* Mon 19th of August till Mon 26th of August: First Test phase - GWU and UGA.
   * Test Server.
-  * Feedback till Thu 15th of May.
-* Mon 13th of May till Mon 20th of May: Second Test phase - GWU and UGA.
+  * Feedback till Thu 29th of August.
+* Mon 2d of September till Mon 9th of September: Second Test phase - GWU and UGA.
   * Test Server.
-  * Feedback till Thu 16th of February.
-* Mon 20th of May till Mon 27th of May: Beta test phase.
+  * Feedback till Thu 12th of September.
+* Mon 16th of September till Mon 23th of September: Beta test phase.
   * Beta Server.
-  * Feedback till Thu 23d of May.
-* Mon 27th of May till Mon 3d of June: Second Beta test phase.
+  * Feedback till Thu 26 of September.
+* Mon 30th of September till Mon 7th of October: Second Beta test phase.
   * Beta Server.
-  * Feedback till Thu 30th of May.
-* Mon 3d of June: Release.   
+  * Feedback till Thu 10th of October.
+* Mon 14 of October: Release.   
