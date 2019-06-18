@@ -267,3 +267,15 @@ the above commands will prompt for a password, enter the password for the ggsql 
 7. Copy back over LocalSettings.php and the images.
 8. Change directory to /var/lib/mediawiki then run:
 `sudo php maintenance/update.php`
+
+### 8. Adding Additional Infoboxes from Wikipedia
+1.	Go to https://en.wikipedia.org/wiki/Special:Export and enter desired Template into the Add pages manually field. Make sure you enter it exactly, including case. For example, in the image below I used Infobox_person. You’ll need to prefix it with Template, as shown in the image. Multiple Templates can be entered at once, just put one on each line. Also, make sure all 3 boxes at the bottom are checked.   
+
+2.	Click Export
+3.	Save the file.
+4.	Go to https://glygen.ccrc.uga.edu/wiki/index.php/Special:Import
+5.	Go to special pages -> Import files
+6.	Click Browse… and select the XML file exported from Wikipedia
+7.	For Interwiki prefix enter glygen.
+8.	Leave Import to default locations checked
+9.	Click Upload File. If any errors occur, it may be because additional extensions are required for that template.
