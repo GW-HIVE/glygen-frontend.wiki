@@ -270,7 +270,7 @@ the above commands will prompt for a password, enter the password for the ggsql 
 
 ### 8. Adding Additional Infoboxes from Wikipedia
 1.	Go to https://en.wikipedia.org/wiki/Special:Export and enter desired Template into the Add pages manually field. Make sure you enter it exactly, including case. For example, in the image below I used Infobox_person. You’ll need to prefix it with Template, as shown in the image. Multiple Templates can be entered at once, just put one on each line. Also, make sure all 3 boxes at the bottom are checked.   
-
+![](https://user-images.githubusercontent.com/35499334/59704205-91ad0480-91c9-11e9-8f52-b8b9666ef023.png)
 2.	Click Export
 3.	Save the file.
 4.	Go to https://glygen.ccrc.uga.edu/wiki/index.php/Special:Import
