@@ -11,6 +11,6 @@
 
 * [Release notes](Release-notes)
 
-* [Upcoming milestones](Version-1.3-milestones)
+* [Upcoming milestones](Version-1.4-milestones)
 
 * [Installation script](Server-installation)
