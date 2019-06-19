@@ -1,6 +1,6 @@
 ## Version 1.4
 
-For a detailed description of all changes see [here](Version-1.3)
+For a detailed description of all changes see [here](Version-1.4)
 
 ## Version 1.3
 
