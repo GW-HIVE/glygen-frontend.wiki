@@ -171,14 +171,16 @@ Infobox Templates need to be imported from Wikipedia. This needs to be done manu
 
 If any additional infobox templates need to be added from Wikipedia, follow the steps below.
 
-1. Go to https://en.wikipedia.org/wiki/Special:Export and enter desired Template into the Add pages manually field. Make sure you enter it exactly, including case. For example, in the image below I used Infobox_person. Also make sure all 3 boxes at the bottom are checked.   
-2. Click Export
-3. Save the file.
-4. Go to https://glygen.ccrc.uga.edu/wiki/index.php/Special:Import
-5. Click Browse… and select the XML file exported from Wikipedia
-6. For Interwiki prefix enter glygen.
-7. Leave Import to default locations checked
-8. Click Upload File. If any errors occur, it may be because additional extensions are required for that template.
+1.	Go to https://en.wikipedia.org/wiki/Special:Export and enter desired Template into the Add pages manually field. Make sure you enter it exactly, including case. For example, in the image below I used Infobox_person. You’ll need to prefix it with Template, as shown in the image. Multiple Templates can be entered at once, just put one on each line. Also, make sure all 3 boxes at the bottom are checked.   
+![](https://user-images.githubusercontent.com/35499334/59704205-91ad0480-91c9-11e9-8f52-b8b9666ef023.png)
+2.	Click Export
+3.	Save the file.
+4.	Go to https://glygen.ccrc.uga.edu/wiki/index.php/Special:Import
+5.	Go to special pages -> Import files
+6.	Click Browse… and select the XML file exported from Wikipedia
+7.	For Interwiki prefix enter glygen.
+8.	Leave Import to default locations checked
+9.	Click Upload File. If any errors occur, it may be because additional extensions are required for that template.
 
 ### 6. Setting Up EditTools
 EditTools is a Gadget that’s used to help with editing. It’s enabled on most major wikis. It uses the CharInsert extension and the Gadgets Extension. Both extensions are installed with ansible, and the steps for manual installation are above. The additional configuration for EditTools has to be done manually. Here are the steps:
@@ -267,15 +269,3 @@ the above commands will prompt for a password, enter the password for the ggsql 
 7. Copy back over LocalSettings.php and the images.
 8. Change directory to /var/lib/mediawiki then run:
 `sudo php maintenance/update.php`
-
-### 8. Adding Additional Infoboxes from Wikipedia
-1.	Go to https://en.wikipedia.org/wiki/Special:Export and enter desired Template into the Add pages manually field. Make sure you enter it exactly, including case. For example, in the image below I used Infobox_person. You’ll need to prefix it with Template, as shown in the image. Multiple Templates can be entered at once, just put one on each line. Also, make sure all 3 boxes at the bottom are checked.   
-![](https://user-images.githubusercontent.com/35499334/59704205-91ad0480-91c9-11e9-8f52-b8b9666ef023.png)
-2.	Click Export
-3.	Save the file.
-4.	Go to https://glygen.ccrc.uga.edu/wiki/index.php/Special:Import
-5.	Go to special pages -> Import files
-6.	Click Browse… and select the XML file exported from Wikipedia
-7.	For Interwiki prefix enter glygen.
-8.	Leave Import to default locations checked
-9.	Click Upload File. If any errors occur, it may be because additional extensions are required for that template.
