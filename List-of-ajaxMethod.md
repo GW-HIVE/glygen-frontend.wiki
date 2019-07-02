@@ -92,8 +92,12 @@
   </tr>
 </table>     
 * POST is also more secure than GET, because you aren't sticking information into a URL.
+
 * Using GET as the method for an HTML form that collects a password or other sensitive information is not the best idea.
-* Use GET when it's safe to allow a person to call an action.
-* POST can transmit a larger amount of information than GET. 'POST' has no size restrictions for transmitted data, whilst 'GET' is limited to 2048 characters.
+
+*  Use GET when it's safe to allow a person to call an action.
+
+*  POST can transmit a larger amount of information than GET. 'POST' has no size restrictions for transmitted data, whilst 'GET' is limited to 2048 characters.
+
 * Use POST for destructive actions such as creation, editing, and deletion, because you can't hit a POST action in the address bar of your browser
 
