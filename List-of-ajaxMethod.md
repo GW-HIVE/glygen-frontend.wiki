@@ -1,40 +1,96 @@
 
 <table class="tg">
   <tr>
-    <th class="tg-yw4l"><b>             Page</b></th>
+    <th class="tg-yw4l"><b>             URL/API</b></th>
     <th class="tg-yw4l"><b>            RequestMethod</b></th>
-    <th class="tg-yw4l"><b>URL/API</b></th>
+    <th class="tg-yw4l"><b>Pages</b></th>
   </tr>
   <tr>
+    <td class="tg-yw4l">Globle_Search_API</td>
+    <td class="tg-yw4l">GET</td>
     <td class="tg-yw4l">Globle Search</td>
-    <td class="tg-yw4l">GET</td>
-    <td class="tg-yw4l">Globalsearch API</td>
-  </tr>
-<tr>
-    <td class="tg-yw4l">All other Searches Page</td>
-    <td class="tg-yw4l">GET</td>
-    <td class="tg-yw4l">Glycan/Protein Search_init API</td>
-  </tr>
-<tr>
-    <td class="tg-yw4l">All other Searches Page</td>
-    <td class="tg-yw4l">POST</td>
-    <td class="tg-yw4l">Glycan/Protein Search API</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">All List Page</td>
-    <td class="tg-yw4l">POST</td>
-    <td class="tg-yw4l">Glycan/Protein List API</td>
   </tr>
  <tr>
-    <td class="tg-yw4l">All Detail Page</td>
-    <td class="tg-yw4l">POST</td>
-    <td class="tg-yw4l">Glycan/Protein Detail API</td>
+    <td class="tg-yw4l">Glycan_Search_init_API</td>
+    <td class="tg-yw4l">GET</td>
+    <td class="tg-yw4l">Glycan_Search page</td>
   </tr>
-</table>
-
-
-
-     
+ <tr>
+    <td class="tg-yw4l">glycan_search_simple_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">Glycan_Search page</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Glycan_Search_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">Glycan_Search page</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Protein_Search_init_API</td>
+    <td class="tg-yw4l">GET</td>
+  <td class="tg-yw4l">Protein_Search page, GlycoProtein_Search page</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Protein_search_simple_API</td>
+    <td class="tg-yw4l">POST</td>
+   <td class="tg-yw4l">Protein_Search page, GlycoProtein_Search page</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Protein_Search_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">Protein_Search page, GlycoProtein_Search page</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Glycan_list_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">Glycan_list, QuickGlycan_list_page</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Protein_list_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">Protein_list, QuickProtein_list_page, GlycoProtein_list</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Protein_Detail_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">Protein_Detail_page, GlycoProtein_Detail_page</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Glycan_Detail_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">Glycan_Detail_page</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Motif_Detail_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">Motif_Detail_page</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">Usecases_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">Quick_search_page</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">Typeahead_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">All_Search_page</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">Log_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">ALL Pages</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">AUTH_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">ALL Pages</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">Contact_API</td>
+    <td class="tg-yw4l">POST</td>
+    <td class="tg-yw4l">ALL Pages, Feedback widget </td>
+  </tr>
+</table>     
 * POST is also more secure than GET, because you aren't sticking information into a URL.
 * Using GET as the method for an HTML form that collects a password or other sensitive information is not the best idea.
 * Use GET when it's safe to allow a person to call an action.
