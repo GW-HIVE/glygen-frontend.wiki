@@ -22,5 +22,5 @@
     https://www.json.org/
 10) Download.js: to trigger a file download from JavaScript.
     http://danml.com/download.html
-11)Protein sequences viewer :Used on Protein detail page in sequences section
- https://github.com/ebi-webcomponents/nightingale
+11) Protein sequences viewer :Used on Protein detail page in sequences section
+    https://github.com/ebi-webcomponents/nightingale
