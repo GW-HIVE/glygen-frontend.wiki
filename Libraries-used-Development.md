@@ -9,18 +9,20 @@
  
 4) Bootstrap framework: for developing a responsive design 
        (http://getbootstrap.com/docs/3.3/).
-5) Mustache Template: Mustache provides templates and views as the basis for creating dynamic templates.
+5) Bootstrap Table: for the list page tables
+       https://bootstrap-table.com/docs/getting-started/introduction/
+6) Mustache Template: Mustache provides templates and views as the basis for creating dynamic templates.
      https://mustache.github.io/
 
-6) Moment.JS:Parse, validate, manipulate, and display dates and times in JavaScript.
+7) Moment.JS:Parse, validate, manipulate, and display dates and times in JavaScript.
     https://momentjs.com/
-7) Alertify.Js: AlertifyJS is a javascript framework for developing pretty browser dialogs and notifications.
+8) Alertify.Js: AlertifyJS is a javascript framework for developing pretty browser dialogs and notifications.
     http://alertifyjs.com/
-8) Chosen.Js: Chosen is a jQuery plugin that makes long, unwieldy select boxes much more user-friendly.
+9) Chosen.Js: Chosen is a jQuery plugin that makes long, unwieldy select boxes much more user-friendly.
     https://harvesthq.github.io/chosen/
-9) Data Format: Receives data in JSON format.
+10) Data Format: Receives data in JSON format.
     https://www.json.org/
-10) Download.js: to trigger a file download from JavaScript.
+11) Download.js: to trigger a file download from JavaScript.
     http://danml.com/download.html
-11) Protein sequences viewer :Used on Protein detail page in sequences section
+12) Protein sequences viewer :Used on Protein detail page in sequences section
     https://github.com/ebi-webcomponents/nightingale
