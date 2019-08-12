@@ -6,3 +6,7 @@ Detailed changelog of version 1.4 (Release date: summer 2019):
 * Made images responsive on zoom.
 * Created brochures, letter templates, power points templates, logos file.
 * Updated text and images layout. 
+* Publication section for glycan and protein details. 
+* Sequon data on sequence view. 
+* Site-Specific page. 
+* Protvista sequence viewer. 
