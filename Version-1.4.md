@@ -10,3 +10,18 @@ Detailed changelog of version 1.4 (Release date: September 2019):
 * Sequon data on sequence view. 
 * Site-Specific page. 
 * Protvista sequence viewer. 
+* Inchi (+key) and Smiles for glycans.
+* Species for orthologues.
+* Search by GO term.
+* GO term on Details pages.
+* Add search for pMe structures.
+* pMe structures on Details pages.
+* Composition based search.
+* Update the text file with installation instructions.
+* Use RCDB PDB links.
+* Cascaded type ahead.
+* Composition on glycan details.
+* Download button on motif page.
+* Compressed file download support.
+
+
