@@ -5,7 +5,7 @@ In order to able to give feedback on any page of the website, we have incorporat
 Login details for PageProofer: 
 * URL: https://app.pageproofer.com/
 * e-mail: myGlyGen@gmail.com
-* password: iLovemyGlyGen
+* password: Myglygen@19
 
 
 It is fairly easy to use the tool. To see a demo on how to use the tool [click here](https://pageproofer.com/demo)
