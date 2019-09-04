@@ -11,4 +11,4 @@
 * Mon 25th of November till Mon 2nd of December: Second Beta test phase - 1 week.
   * Beta Server.
   * Feedback till Mon 2nd of December.
-* Mon 9th of December: Release.
+* Mon 9th of December 2019: Release.
