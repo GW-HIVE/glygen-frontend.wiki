@@ -1,14 +1,14 @@
-* Mon 9th of September till Mon 4th of November: That is the development phase - 8 weeks.
-* Mon 4th of November till Mon 11th November: First Test phase - GWU and UGA - 1 week.
-  * Test Server.
-  * Feedback till Thu 7th of November.
-* Mon 11th of November till Mon 18th of November: Second Test phase - GWU and UGA -1 week.
+* Mon 16th of September till Mon 11th of November: That is the development phase - 8 weeks.
+* Mon 11th of November till Mon 18th November: First Test phase - GWU and UGA - 1 week.
   * Test Server.
   * Feedback till Thu 14th of November.
-* Mon 18th of November till Mon 25th of November: Beta test phase - 1 week.
+* Mon 18th of November till Mon 25th of November: Second Test phase - GWU and UGA -1 week.
+  * Test Server.
+  * Feedback till Thu 21th of November.
+* Mon 25th of November till Mon 2d of December: Beta test phase - 1 week.
   * Beta Server.
-  * Feedback till 21st of November.
-* Mon 25th of November till Mon 2nd of December: Second Beta test phase - 1 week.
+  * Feedback till Wed 22d of November.
+* Mon 2d of December till Mon 9th of December: Second Beta test phase - 1 week.
   * Beta Server.
-  * Feedback till Mon 2nd of December.
-* Mon 9th of December 2019: Release.
+  * Feedback till Thu 5th of December.
+* Mon 16th of December 2019: Release.
