@@ -1,9 +1,7 @@
 ## Version 1.5
 * Isoform Alignment.
 * Homomlog Alignment.
-* site-specific page improvement.
-* Protvista tooltip improvement.
-* Usecase added in the quick search.
+* New Usecase added in the quick search.
 
 
 
