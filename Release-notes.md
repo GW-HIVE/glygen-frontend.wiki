@@ -6,16 +6,16 @@
 
 
 ## Version 1.4
-New "Media" page displays GlyGen presentations, talks, brochures, posters, logos, and templates.
-New "Frameworks" page acknowledgment of libraries and frameworks that used to develop GlyGen.
-New "How to cite" page displays GlyGen publications and citations.
-Sequon data on sequence view.
-Site-Specific page.
-Protvista sequence viewer.
-Search by GO term.
-Add search for pMe structures.
-Cascaded type ahead.
-Compressed file download support.
+* New "Media" page displays GlyGen presentations, talks, brochures, posters, logos, and templates.
+* New "Frameworks" page acknowledgment of libraries and frameworks that used to develop GlyGen.
+* New "How to cite" page displays GlyGen publications and citations.
+* Sequon data on sequence view.
+* Site-Specific page.
+* Protvista sequence viewer.
+* Search by GO term.
+* Add search for pMe structures.
+* Cascaded type ahead.
+* Compressed file download support.
 For a detailed description of all changes see [here](Version-1.4)
 
 ## Version 1.3
@@ -41,7 +41,7 @@ For a detailed description of all changes see [here](Version-1.3)
 * Changed the 'Found Glycoproteins' section to a table on the glycan detail page. 
 * The map in the about us page is highlighted four countries with hover tooltip that involved in GlyGen's project.
 * A new team members added to about us page.
-* Added helpful links to find my accession numbers or IDs with hover tooltips under every input field in every search pages. 
+* Added helpful links to find my accession numbers or IDs with hover tooltips under every input field in every search page. 
 * Added a motif detail page which can be accessed by clicking on one of the motif's links in the glycan detail page. 
 * Implementation of global search functionality.
 * Added links on the disclaimer, privacy_policy pages to GitHub explaining how we tracking user activity.
