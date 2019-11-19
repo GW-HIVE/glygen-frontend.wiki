@@ -2,7 +2,7 @@
 * Isoform Alignment.
 * Homolog Alignment.
 * New Usecase added in the quick search.
-
+For a detailed description of all changes see [here](Version-1.5)
 
 
 ## Version 1.4
