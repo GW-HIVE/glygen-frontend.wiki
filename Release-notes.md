@@ -25,6 +25,7 @@
 * Add search for pMe structures.
 * Cascaded type ahead.
 * Compressed file download support.
+
 For a detailed description of all changes see [here](Version-1.4)
 
 ## Version 1.3
