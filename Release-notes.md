@@ -65,4 +65,9 @@ For a detailed description of all changes see [here](Version-1.2)
 For a detailed description of all changes see [here](Version-1.1)
 
 ## Version 1.0
-The initial release of the GlyGen portal. For a detailed description of all changes see [here](Version-1.0)
+* The initial release of the GlyGen portal.
+* GlyGen Portal available with three Protein and Glycan and Glycoprotein advanced search page.
+* Result of searches is available in Protein and Glycan and Glycoprotein list pages.
+* Each list page provides details of Protein and Glycan available with one click on accession.
+
+ For a detailed description of all changes see [here](Version-1.0)
