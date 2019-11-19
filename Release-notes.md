@@ -2,7 +2,16 @@
 * Isoform Alignment.
 * Homolog Alignment.
 * New Usecase added in the quick search.
-For a detailed description of all changes see [here](Version-1.5)
+* Composition Search.
+* Go ID search.
+* PMID search.
+* Batch search on advanced protein and glycan search page.
+* Multi-select option for amino acids on advanced glycoprotein search.
+* Multi-select option for organisms on advanced glycan search.
+* Integrate subsumption browser.
+
+
+  For a detailed description of all changes see [here](Version-1.5)
 
 
 ## Version 1.4
