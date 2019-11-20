@@ -5,8 +5,8 @@ Detailed changelog of version 1.5 (Release date: November-December 2019):
 * Homomlog Alignment from homolog section of Protein detail page.
 * New use case is added in the quick search.
 * PMID search is available on advanced search pages.
-* site-specific page site annotation renaming.
-* gene location on protein details.
+* Site-specific page site annotation renaming.
+* Gene location on protein details.
 * Papers update on how to cite page.
 * Added posters to the media page.
 * New team members on the About Us page.
