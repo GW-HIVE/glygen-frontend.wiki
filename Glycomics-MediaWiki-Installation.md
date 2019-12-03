@@ -1,4 +1,4 @@
-## ggwiki
+## Glycomics MediaWiki
 ggwiki is used to host an instance of mediawiki. It’s an Ubuntu VM.
 ### 1. List of Extensions Installed
 This is a list of installed extensions.  Installation instructions for each can be found below.
@@ -269,3 +269,4 @@ the above commands will prompt for a password, enter the password for the ggsql 
 7. Copy back over LocalSettings.php and the images.
 8. Change directory to /var/lib/mediawiki then run:
 `sudo php maintenance/update.php`
+
