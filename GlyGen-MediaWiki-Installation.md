@@ -20,5 +20,6 @@ MediaWiki is distributed in the hope that it will be useful, but WITHOUT ANY WAR
 You should have received [a copy of the GNU General Public License](https://wiki.glygen.org/COPYING) along with this program; if not, write to the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA or [read it online](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
 
 ### 2. Installed software
+![Installed software](https://user-images.githubusercontent.com/35499334/70091433-14941100-15ea-11ea-9898-25218386c13b.png)
 
 ### 3. Entry point URLs
