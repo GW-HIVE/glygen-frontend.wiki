@@ -23,3 +23,27 @@ You should have received [a copy of the GNU General Public License](https://wiki
 ![Installed software](https://user-images.githubusercontent.com/35499334/70091433-14941100-15ea-11ea-9898-25218386c13b.png)
 
 ### 3. Entry point URLs
+![Entry points urls](https://user-images.githubusercontent.com/35499334/70091822-f4188680-15ea-11ea-8aee-09af02aa6100.png)
+
+### 4. Installed skins
+![Installed skins](https://user-images.githubusercontent.com/35499334/70091915-26c27f00-15eb-11ea-8b75-da6fabdc01db.png)
+
+### 5. Installed extensions
+![special pages](https://user-images.githubusercontent.com/35499334/70091944-317d1400-15eb-11ea-84ad-59a476222c84.png)
+![Editors](https://user-images.githubusercontent.com/35499334/70091967-393cb880-15eb-11ea-8429-b5d197069bb2.png)
+![parser hooks](https://user-images.githubusercontent.com/35499334/70091985-45c11100-15eb-11ea-9d21-563147628933.png)
+![media handlers](https://user-images.githubusercontent.com/35499334/70092009-4e194c00-15eb-11ea-863e-8a285f7310f6.png)
+![spam prevention](https://user-images.githubusercontent.com/35499334/70092019-55405a00-15eb-11ea-8706-b93c9ceecebb.png)
+![other](https://user-images.githubusercontent.com/35499334/70092030-5bced180-15eb-11ea-9393-00708517ee7c.png)
+
+## 6. Installed libraries
+![Installed libraries 1](https://user-images.githubusercontent.com/35499334/70092739-f085ff00-15ec-11ea-9d9b-415f0c0f8615.png)
+![Installed libraries 2](https://user-images.githubusercontent.com/35499334/70092755-fa0f6700-15ec-11ea-8fa5-14876ba1ac75.png)
+![Installed libraries 3](https://user-images.githubusercontent.com/35499334/70092808-16ab9f00-15ed-11ea-80f6-0f9c7ab5d489.png)
+
+## 7. [Parser extension tags](https://www.mediawiki.org/wiki/Manual:Tag_extensions)
+`<charinsert>, <gallery>, <indicator>, <nowiki>, <pre>, <ref>, <references>, <section> and <templatestyles>`
+
+## 8. [Parser function hooks](https://www.mediawiki.org/wiki/Manual:Parser_functions)
+anchorencode, basepagename, basepagenamee, bidi, canonicalurl, canonicalurle, cascadingsources, count, defaultsort, displaytitle, explode, expr, filepath, formatdate, formatnum, fullpagename, fullpagenamee, fullurl, fullurle, gender, grammar, if, ifeq, iferror, ifexist, ifexpr, int, invoke, language, lc, lcfirst, len, localurl, localurle, lst, lsth, lstx, namespace, namespacee, namespacenumber, ns, nse, numberingroup, numberofactiveusers, numberofadmins, numberofarticles, numberofedits, numberoffiles, numberofpages, numberofusers, padleft, padright, pageid, pagename, pagenamee, pagesincategory, pagesize, plural, pos, protectionexpiry, protectionlevel, rel2abs, replace, revisionday, revisionday2, revisionid, revisionmonth, revisionmonth1, revisiontimestamp, revisionuser, revisionyear, rootpagename, rootpagenamee, rpos, special, speciale, sub, subjectpagename, subjectpagenamee, subjectspace, subjectspacee, subpagename, subpagenamee, switch, tag, talkpagename, talkpagenamee, talkspace, talkspacee, time, timel, titleparts, uc, ucfirst, urldecode and urlencode
+
