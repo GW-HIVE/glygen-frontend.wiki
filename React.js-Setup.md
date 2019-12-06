@@ -13,7 +13,7 @@
        1. npm install -g create-react-app
        *  MAC USERS: sudo npm install -g create-react-app
        2. npm react –version
-       3. create-react-app my-app (new react folder creation)
+       3. npx create-react-app my-app (new react folder creation)
        4. cd my-app
        5. npm start
 ### 4. Install Babel from your app project (Babel is a JavaScript compiler) [Preset react](https://babeljs.io/docs/en/babel-preset-react)
