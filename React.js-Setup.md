@@ -5,6 +5,10 @@
        1. Prettier
        2. ESLint
        3. Git extension pack
+       4. Bracket Pair Colorizer
+       5. ES7 React/Redux/GraphQL/React-Native snippets
+       6. Auto Rename Tag
+
 ### 3. React.js app [setup](https://www.robinwieruch.de/react-js-macos-setup)
        1. npm install -g create-react-app
        *  MAC USERS: sudo npm install -g create-react-app
