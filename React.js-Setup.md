@@ -12,7 +12,7 @@
 ### 3. React.js app [setup](https://www.robinwieruch.de/react-js-macos-setup)
        1. npm install -g create-react-app
        *  MAC USERS: sudo npm install -g create-react-app
-       2. create-react-app –version
+       2. npm react –version
        3. create-react-app my-app (new react folder creation)
        4. cd my-app
        5. npm start
