@@ -21,4 +21,11 @@
        * MAC USERS: sudo npm install --save-dev @babel/preset-react 
 ## my-app dependencies
       * MAC USERS USE sudo before npm
-      1. npm install react-bootstrap
+      1. sudo npm install react-bootstrap
+      2. sudo npm install react-bootstrap-wizard
+      3. sudo npm install react-dom
+      4. sudo npm install react-helmet
+      5. sudo npm install react-router-dom
+      6. sudo npm install react-scripts
+### 5. Learn react
+1. [React training](https://reacttraining.com/react-router/web/guides/quick-start)
