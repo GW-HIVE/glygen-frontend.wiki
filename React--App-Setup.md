@@ -1,5 +1,5 @@
 ## React.js app installation
-### 1. node.js [current version ](https://nodejs.org/en/)
+### 1. node.js current version [download ](https://nodejs.org/en/)
 ### 2. Visual Studio code editor [download](https://code.visualstudio.com/)
     Recommended extensions
        1. Prettier
