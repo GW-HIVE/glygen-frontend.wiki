@@ -30,9 +30,12 @@
 ### 5. Learn react
 1. [reacttraining.com](https://reacttraining.com/react-router/web/guides/quick-start)
 2. [reactjs.org](https://reactjs.org/docs/getting-started.html)
-3. [material-ui.com](https://material-ui.com/) React framework
 ### 6. Add Dynamic Meta Tags
 * [Example 1](https://www.kapwing.com/blog/how-to-add-dynamic-meta-tags-server-side-with-create-react-app/) 
 ### 7. React Developer Tools
 * [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en)
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/)
+### 8. React Frameworks
+1. [material-ui.com](https://material-ui.com/)
+2. [React bootstrap 4](https://react-bootstrap.github.io/) framework
+3. [React Bootstrap 4 Table](https://react-bootstrap-table.github.io/react-bootstrap-table2/docs/bootstrap4.html)
