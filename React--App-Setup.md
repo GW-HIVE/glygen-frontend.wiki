@@ -39,3 +39,4 @@
 1. [material-ui.com](https://material-ui.com/) UI Framework
 2. [React bootstrap 4](https://react-bootstrap.github.io/) UI Framework
 3. [React Bootstrap 4](https://react-bootstrap-table.github.io/react-bootstrap-table2/docs/bootstrap4.html) Table Framework
+4. Redux ([Hooks vs. Redux](https://medium.com/javascript-scene/do-react-hooks-replace-redux-210bab340672))
