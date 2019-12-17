@@ -40,3 +40,19 @@
 2. [React bootstrap 4](https://react-bootstrap.github.io/) UI Framework
 3. [React Bootstrap 4](https://react-bootstrap-table.github.io/react-bootstrap-table2/docs/bootstrap4.html) Table Framework
 4. Redux ([Hooks vs. Redux](https://medium.com/javascript-scene/do-react-hooks-replace-redux-210bab340672))
+
+### 9.Folder structure 
+    SOURCE:
+         Pages: all page level components 
+             CSS
+             JS
+         Components: all other components 
+               CSS
+               JS
+         Service:
+         Json:
+         Utility:
+         Images:
+    Unit Test:
+       
+    
