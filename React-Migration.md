@@ -69,4 +69,41 @@
   }, 
   []);
        
-    
+    ### 10.React Deployment strategy:
+       1. Docker
+
+    ### 11.React Common ws invocation:
+       1. Everyone will use a common component/function to invoke WS/AJAX calls.
+
+    ### 12.React semantic url - routing for web pages:
+       1. We will use <Route> a "react-router-dom" component and parameters to implement semantic url.
+       2. We will use semantic url for glycan pages, below are some examples.
+          1. /protein_search.html -> /protein/search
+          2. /glycan_search.html -> /glycan/search
+          3. /protein_list.html?id=5888f93bcb91e2f2e807ef5bc4b1858e 
+             -> /protein/list/5888f93bcb91e2f2e807ef5bc4b1858e
+          4. /glycan_list.html?id=adc1a1030ce36ce29287fe023aa8cdec
+             -> /glycan/list/adc1a1030ce36ce29287fe023aa8cdec
+          5. /protein_detail.html?uniprot_canonical_ac=P14210-1
+             -> protein/P14210-1
+          6. /glycan_detail.html?glytoucan_ac=G17689DH
+             -> /glycan/G17689DH
+
+    ### 12.React state management:
+         1. Privacy settings (session, tabs, pages)
+            -> Session. User privacy settings need to be remembered across browser sessions. 
+               Can use local storage for that.
+         2. Browsing history, such as list page ID on a details page (pages, tabs?)
+            -> We should not provide breadcrumbs on details page as usually semantic url pages do not have 
+               breadcrumbs. 
+               Another option is provide breadcrumbs for list and details page when user is in same tab but dont 
+               provide that option when user opens the details page in new tab. As list id is not persistent in 
+               db for long time breadcrumbs on details pages will be invalid if user bookmarks the page. But if 
+               user opens the list or details page in the same tab we can use react state management for 
+               breadcrumb management.
+         3. Basket/Cart (pages, tabs, session?)
+            -> Session. User cart data need to be remembered across browser sessions. 
+               Can use local storage or IndexedDb (for large data).
+         4. Column selection on the list page.
+            -> Session. User column selections need to remembered across browser sessions. 
+               Can use local storage or IndexedDb (for large data).
