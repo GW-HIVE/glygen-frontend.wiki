@@ -54,5 +54,19 @@
          Utility:
          Images:
     Unit Test:
+
+### 10.AJAX Request in React using axios:
+        useEffect(() => {
+    axios.get(
+      'https://api.glygen.org/protein/list?query={"id":"2f5f963be06fd39152da2a54508a9935","offset":1,"limit":20,"sort":"uniprot_canonical_ac","order":"asc"}'
+    ).then(({ data }) => {
+     
+
+
+      setData(data.results);
+   
+    });
+  }, 
+  []);
        
     
