@@ -95,11 +95,11 @@
              Can use local storage for that.
        2. Browsing history, such as list page ID on a details page (pages, tabs?)
           -> We should not provide breadcrumbs on details page as usually semantic url pages do not have 
-             breadcrumbs. Another option is provide breadcrumbs for list and details page when user is in same 
-             tab but dont provide that option when user opens the details page in new tab. As list id is not 
-             persistent in db for long time breadcrumbs on details pages will be invalid if user bookmarks the 
-             page. But if user opens the list or details page in the same tab we can use react state management 
-             for breadcrumb management.
+             breadcrumbs. Another option is to provide breadcrumbs for list and details page when user is in 
+             same tab but dont provide that option when user opens the details page in new tab. As list id is 
+             not persistent in db for long time breadcrumbs on details pages will be invalid if user bookmarks 
+             the page. But if user opens the list or details page in the same tab we can use react state 
+             management for breadcrumbs.
        3. Basket/Cart (pages, tabs, session?)
           -> Session. User cart data need to be remembered across browser sessions. 
              Can use local storage or IndexedDb (for large data).
