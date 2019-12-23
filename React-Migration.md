@@ -42,7 +42,9 @@
 4. Redux ([Hooks vs. Redux](https://medium.com/javascript-scene/do-react-hooks-replace-redux-210bab340672))
 
 ### 9.Folder structure 
-    SOURCE:
+**Proposal 1**
+
+      SOURCE:
          Pages: all page level components 
              CSS
              JS
@@ -54,6 +56,10 @@
          Utility:
          Images:
     Unit Test:
+
+**Proposal 2** 
+
+[React Folder structure proposal](https://docs.google.com/document/d/10msy5PJkh3l0mD-L04chshJd_w2CCWlyDmcpJZ48bpI/edit) You can edit it in the google doc. or add your own ideas to it by creating "version2". Tatiana
 
 ### 10.AJAX Request in React using axios:
         useEffect(() => {
