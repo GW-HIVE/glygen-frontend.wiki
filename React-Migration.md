@@ -105,7 +105,8 @@
              same tab but dont provide that option when user opens the details page in new tab. As list id is 
              not persistent in db for long time breadcrumbs on details pages will be invalid if user bookmarks 
              the page. But if user opens the list or details page in the same tab we can use react state 
-             management for breadcrumbs.
+             management for breadcrumbs. Another option is to show a “back” link instead of breadcrumbs on the 
+             same tab and dont show it on different tab. For now we will not show breadcrumbs.
        3. Basket/Cart (pages, tabs, session?)
           -> Session. User cart data need to be remembered across browser sessions. 
              Can use local storage or IndexedDb (for large data).
