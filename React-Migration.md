@@ -61,25 +61,22 @@
 
 [React Folder structure proposal](https://docs.google.com/document/d/10msy5PJkh3l0mD-L04chshJd_w2CCWlyDmcpJZ48bpI/edit) You can edit it in the google doc. or add your own ideas to it by creating "version2". Tatiana
 
-### 10.AJAX Request in React using axios:
+### 10. React ws invocation
+       1. AJAX Request in React using axios:
         useEffect(() => {
-    axios.get(
-      'https://api.glygen.org/protein/list?query={"id":"2f5f963be06fd39152da2a54508a9935","offset":1,"limit":20,"sort":"uniprot_canonical_ac","order":"asc"}'
-    ).then(({ data }) => {
-     
-
-
-      setData(data.results);
-   
-    });
-  }, 
-  []);
+         axios.get(
+          'https://api.glygen.org/protein/list?query= 
+      {"id":"2f5f963be06fd39152da2a54508a9935","offset":1,"limit":20,"sort":"uniprot_canonical_ac","order":"asc"}'
+      ).then(({ data }) => {    
+        setData(data.results);
+      });
+      }, 
+     []);
+       2. React common ws invocation:
+          1. Everyone will use a common component/function to invoke WS/AJAX calls.
        
-### 10.React Deployment strategy:
+### 11.React Deployment strategy:
        1. Docker
-
-### 11.React Common ws invocation:
-       1. Everyone will use a common component/function to invoke WS/AJAX calls.
 
 ### 12.React semantic url - routing for web pages:
        1. We will use <Route> a "react-router-dom" component and parameters to implement semantic url.
