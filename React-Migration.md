@@ -144,7 +144,7 @@
           -> Session. User cart data need to be remembered across browser sessions. 
              Can use local storage or IndexedDb (for large data).
        4. Column selection on the list page.
-          -> Session. User column selections need to remembered across browser sessions. 
+          -> Session. User column selections need to be remembered across browser sessions. 
              Can use local storage or IndexedDb (for large data).
 
 ### 13.React Unit testing
