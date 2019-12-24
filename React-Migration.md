@@ -83,7 +83,7 @@
 
 ### 12.React semantic url - routing for web pages:
        1. We will use <Route> a "react-router-dom" component and parameters to implement semantic url.
-       2. We will use semantic url for glycan pages, below are some examples.
+       2. We will use semantic url for glycan pages, below are examples.
           1. /protein_search.html -> /protein/search
           2. /glycan_search.html -> /glycan/search
           3. /protein_list.html?id=5888f93bcb91e2f2e807ef5bc4b1858e 
@@ -94,6 +94,39 @@
              -> protein/P14210-1
           6. /glycan_detail.html?glytoucan_ac=G17689DH
              -> /glycan/G17689DH
+          7. /quick_search.html -> /quick/search
+          8. /index.html -> /index
+          9. /index.html#tryMe -> /index#tryMe
+          10. /about.html -> /about
+          11. /contact.html -> /contact
+          12. /feedback.html -> /feedback
+          13. /quick_search.html -> /quick/search
+          14. /how_to_cite.html -> /how_to_cite
+          15. /media.html -> /media
+          16. /resources.html -> /resources
+          17. /frameworks.html -> /frameworks
+          18. /protvista_index.html?uniprot_canonical_ac=P14210-1&listID=5888f93bcb91e2f2e807ef5bc4b1858e
+              -> -> protvista/P14210-1
+          19. /glygen_settings.html -> /settings
+          20. /global_search_result.html?search_query=G17689DH
+              -> /global/search_result
+          21. /disclaimer.html -> /disclaimer
+          22. /privacy_policy.html -> /privacy_policy
+          23. /reset_settings.html -> /reset_settings
+          24. /homolog_alignment.html?uniprot_canonical_ac=P14210- 
+              1&listID=3cd22aa308c52c8c709aee045e1c55e3&alignment=homologset.oma 
+              -> /homolog_alignment/P14210-1/homologset.oma
+          25. /isoform_alignment.html?uniprot_canonical_ac=P14210- 
+              1&listID=3cd22aa308c52c8c709aee045e1c55e3&alignment=isoformset.uniprotkb
+              -> /isoform_alignment/P14210-1/isoformset.uniprotkb
+          26. /quick_protein_list.html?id=dc6c48316a12e3f4a3bcb0bd4b9e0d76&question=QUESTION_1
+              -> /quick_protein/list/5888f93bcb91e2f2e807ef5bc4b1858e/QUESTION_1
+          27. /locus_list.html?id=dc6c48316a12e3f4a3bcb0bd4b9e0d76&question=QUESTION_3
+              -> /locus/list/dc6c48316a12e3f4a3bcb0bd4b9e0d76/QUESTION_3
+          28. /protein_orthologus.html?id=7db9220fe2a58c1b7724ec1a582c08c5&question=QUESTION_4
+              -> /protein_orthologus/list/7db9220fe2a58c1b7724ec1a582c08c5/QUESTION_4
+          29. /quick_glycan_list.html?id=c206386ebc720a6f3dbe70d3e623267f&question=QUESTION_6
+              -> /quick_glycan/list/c206386ebc720a6f3dbe70d3e623267f/QUESTION_6
 
 ### 12.React state management:
        1. Privacy settings (session, tabs, pages)
