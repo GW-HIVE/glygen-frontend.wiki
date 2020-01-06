@@ -74,11 +74,10 @@
      []);
        2. React common ws invocation:
           1. Everyone will use a common component/function to invoke WS/AJAX calls.
-       
-### 11.React Deployment strategy:
+       3.React Deployment strategy:
        1. Docker
 
-### 12.React semantic url - routing for web pages:
+### 11.React semantic url - routing for web pages:
        1. We will use <Route> a "react-router-dom" component and parameters to implement semantic url.
        2. We will use semantic url for glycan pages, below are examples.
           1. /protein_search.html -> /protein/search
