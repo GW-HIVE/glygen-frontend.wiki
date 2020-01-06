@@ -63,15 +63,31 @@
 
 ### 10. React ws invocation
        1. AJAX Request in React using axios:
-        useEffect(() => {
-         axios.get(
-          'https://api.glygen.org/protein/list?query= 
-      {"id":"2f5f963be06fd39152da2a54508a9935","offset":1,"limit":20,"sort":"uniprot_canonical_ac","order":"asc"}'
-      ).then(({ data }) => {    
+       useEffect(() => {
+    setProtienListId(props.protienListId);
+
+    const getProtienListData = axios.get(
+      `https://api.glygen.org/protein/list?query={"id":"${props.protienListId}","offset":1,"limit":100,"sort":"uniprot_canonical_ac","order":"asc"}`
+    );
+    
+    getProtienListData.then(({ data }) => {
+      if (data.code) {
+        console.log(data.code);
+        // displayErrorByCode(data.code);
+        // activityTracker("error", id, "error code: " + data.code + " (page: " + page + ", sort: " + sort + ", dir: " + dir + ", limit: " + limit + ")");
+      } else {
+        // place to change values before rendering
         setData(data.results);
-      });
-      }, 
-     []);
+        setQuery(data.query);
+        setPagination(data.pagination);
+      }
+    });
+
+    getProtienListData.catch(({ response }) => {
+      alert(JSON.stringify(response))
+    });
+  }, 
+  []);
        2. React common ws invocation:
           1. Everyone will use a common component/function to invoke WS/AJAX calls.
        3.React Deployment strategy:
