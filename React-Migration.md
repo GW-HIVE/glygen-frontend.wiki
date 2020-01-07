@@ -88,12 +88,15 @@
     });
   }, 
   []);
+
+
        2. React common ws invocation:
           1. Everyone will use a common component/function to invoke WS/AJAX calls.
-       3.React Deployment strategy:
+ 
+### 11.React Deployment strategy:
        1. Docker
 
-### 11.React semantic url - routing for web pages:
+### 12.React semantic url - routing for web pages:
        1. We will use <Route> a "react-router-dom" component and parameters to implement semantic url.
        2. We will use semantic url for glycan pages, below are examples.
           1. /protein_search.html -> /protein/search
@@ -140,7 +143,7 @@
           29. /quick_glycan_list.html?id=c206386ebc720a6f3dbe70d3e623267f&question=QUESTION_6
               -> /quick_glycan/list/c206386ebc720a6f3dbe70d3e623267f/QUESTION_6
 
-### 12.React state management:
+### 13.React state management:
        1. Privacy settings (session, tabs, pages)
           -> Session. User privacy settings need to be remembered across browser sessions. 
              Can use local storage for that.
@@ -159,7 +162,7 @@
           -> Session. User column selections need to be remembered across browser sessions. 
              Can use local storage or IndexedDb (for large data).
 
-### 13.React Unit testing
+### 14.React Unit testing
        1. React testing library: https://testing-library.com/docs/intro
        2. Initially we should implement page level test cases which simulate user scenarios.
        3. In the next phase implement component level test cases as required.
