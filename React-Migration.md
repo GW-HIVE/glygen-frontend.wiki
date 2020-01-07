@@ -87,8 +87,7 @@
       alert(JSON.stringify(response))
     });
   }, 
-  []);
-
+   []);
 
        2. React common ws invocation:
           1. Everyone will use a common component/function to invoke WS/AJAX calls.
