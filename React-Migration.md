@@ -160,3 +160,9 @@
              Can use local storage or IndexedDb (for large data).
 
 ### 13.React Unit testing
+       1. React testing library: https://testing-library.com/docs/intro
+       2. Initially we should implement page level test cases which simulate user scenarios.
+       3. In the next phase implement component level test cases as required.
+       4. Test component should be integrated in release cycle to automate test execution. This will help in
+          minimizing release cycle time.
+        
