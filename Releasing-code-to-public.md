@@ -5,8 +5,7 @@
 * URL - https://github.com/glygener
 * Username - glygener
 * Email - myglygen@gmail.com
-* New password (Sept 2019) - xudh_Sthr$34
-* Old password - GlyGenu01 (i.e. zero one)
+* Password (Jan 2020) - **glygenu01** (zero 1) all in small case
 
 ## Moving the code to the public repository
 * Checkout the branch: On the `GW-HIVE/glygen-frontend` (private) repository switch to the branch you wish to release.
