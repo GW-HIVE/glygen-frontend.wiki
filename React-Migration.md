@@ -172,4 +172,5 @@
        3. In the next phase implement component level test cases as required.
        4. Test component should be integrated in release cycle to automate test execution. This will help in
           minimizing release cycle time.
-        
+### 15. Useful Resources & Links
+  1. Using CSS Modules in create-react-app [Info 1](https://glenmaddern.com/articles/css-modules), [Info 2](https://medium.com/nulogy/how-to-use-css-modules-with-create-react-app-9e44bec2b5c2), [Info 3](https://github.com/css-modules/css-modules)    
