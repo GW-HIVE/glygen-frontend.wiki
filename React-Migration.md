@@ -155,8 +155,7 @@
              not persistent in db for long time breadcrumbs on details pages will be invalid if user bookmarks 
              the page. But if user opens the list or details page in the same tab we can use react state 
              management for breadcrumbs. Another option is to show a “back” link instead of breadcrumbs on the 
-             same tab and dont show it when page is opened in different tab. For now we will not show breadcrumbs 
-             and show “back” link instead.
+             same tab and dont show it when page is opened in different tab. For now we will not show breadcrumbs and show “back” link instead.
        3. Basket/Cart (pages, tabs, session?)
           -> Session. User cart data need to be remembered across browser sessions. 
              Can use local storage or IndexedDb (for large data).
@@ -168,9 +167,10 @@
        1. React testing: 
           https://testing-library.com/docs/intro
           https://reactjs.org/docs/testing-recipes.html#mocking-modules
-       2. Initially we should implement page level test cases which simulate user scenarios.
-       3. In the next phase implement component level test cases as required.
-       4. Test component should be integrated in release cycle to automate test execution. This will help in
+       2. Initially we should implement page-level test cases that simulate user scenarios.
+       3. In the next phase implement component-level test cases as required.
+       4. Test component should be integrated into a release cycle to automate test execution. This will help in
           minimizing release cycle time.
 ### 15. Useful Resources & Links
-  1. Using CSS Modules in create-react-app [Info 1](https://glenmaddern.com/articles/css-modules), [Info 2](https://medium.com/nulogy/how-to-use-css-modules-with-create-react-app-9e44bec2b5c2), [Info 3](https://github.com/css-modules/css-modules)    
+  1. Using CSS Modules in create-react-app [Info 1](https://glenmaddern.com/articles/css-modules), [Info 2](https://medium.com/nulogy/how-to-use-css-modules-with-create-react-app-9e44bec2b5c2), [Info 3](https://github.com/css-modules/css-modules)   
+  2. [Framer-motion](https://www.framer.com/api/). Read [article](https://medium.com/better-programming/smooth-animations-with-react-and-framer-motion-c272b6f22f67)
