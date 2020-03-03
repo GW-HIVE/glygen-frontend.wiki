@@ -175,3 +175,4 @@
   1. Using CSS Modules in create-react-app [Info 1](https://glenmaddern.com/articles/css-modules), [Info 2](https://medium.com/nulogy/how-to-use-css-modules-with-create-react-app-9e44bec2b5c2), [Info 3](https://github.com/css-modules/css-modules)   
   2. [Framer-motion](https://www.framer.com/api/). Read [article](https://medium.com/better-programming/smooth-animations-with-react-and-framer-motion-c272b6f22f67)
   3. Sidebar with subitems. [Article](https://dev.to/jsmanifest/create-a-modern-dynamic-sidebar-menu-in-react-using-recursion-36eo)
+  4. Google metadata length [Article](https://www.tutorialrepublic.com/faq/what-is-the-maximum-length-of-title-and-meta-description-tag.php)
