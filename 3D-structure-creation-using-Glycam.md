@@ -26,6 +26,13 @@ https://dev.glycam.org/json/
 
 **HTTP method:** POST
 
+**Authentication:**
+The token needs to be set into the header 
+```
+"X-CSRFToken": qcRSMTl1tTJUMlSoyL4UpJ4y2iLb6k0KjiCCFT1gUan3U07iVzOgwToiW39YAd5P
+```
+
+
 **Request:**
 
 Payload of the post request is a JSON with the request:
