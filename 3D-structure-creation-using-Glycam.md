@@ -30,23 +30,41 @@ https://dev.glycam.org/json/
 
 Payload of the post request is a JSON with the request:
 `{
+
    "entity":{
+
       "type":"Sequence",
+
       "services":[
+
          {
+
             "Build":{
+
                "type":"Build3DStructure"
+
             }
+
          }
+
       ],
+
       "inputs":[
+
          {
+
             "Sequence":{
+
                "payload":"DGlcpNAcb1-OH"
+
             }
+
          }
+
       ]
+
    }
+
 }`
 Most of the JSON is static. The _entry.inputs.sequence.payload_ attribute contains the glycan sequence in Glycam format.
 
