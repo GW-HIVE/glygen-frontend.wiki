@@ -29,7 +29,8 @@ https://dev.glycam.org/json/
 **Request:**
 
 Payload of the post request is a JSON with the request:
-```{
+```
+{
 
    "entity":{
 
@@ -65,7 +66,8 @@ Payload of the post request is a JSON with the request:
 
    }
 
-}```
+}
+```
 Most of the JSON is static. The _entry.inputs.sequence.payload_ attribute contains the glycan sequence in Glycam format.
 
 
