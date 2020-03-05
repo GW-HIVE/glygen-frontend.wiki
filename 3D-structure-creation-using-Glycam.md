@@ -62,7 +62,46 @@ Most of the JSON is static. The _entry.inputs.sequence.payload_ attribute contai
 
 **Response:**
 
-The token is return in the body of the response as plain text. Its a long alphanumeric string (e.g. qcRSMTl1tTJUMlSoyL4UpJ4y2iLb6k0KjiCCFT1gUan3U07iVzOgwToiW39YAd5P).
+The response is a JSON string with the job ID and download URL or an error report.
+```
+{
+   "entity":{
+      "type":"Sequence"
+   },
+   "responses":[
+      {
+         "SequenceEvaluation":{
+            "type":"Evaluate",
+            "outputs":[
+               {
+                  "SequenceValidation":{
+                     "SequenceIsValid":true
+                  }
+               },
+               {
+                  "BuildOptions":{
+                     "options":[
+                        {
+                           "Linkages":[
+                              null
+                           ]
+                        }
+                     ]
+                  }
+               }
+            ]
+         }
+      },
+      {
+         "Build3DStructure":{
+            "payload":"8287bd12-f331-42e1-ace4-ca22583ccf5a",
+            "downloadUrl":"http://dev.glycam.org/json/download/cb/8287bd12-f331-42e1-ace4-ca22583ccf5a"
+         }
+      }
+   ]
+}
+```
+
 
 **Errors:**
 
