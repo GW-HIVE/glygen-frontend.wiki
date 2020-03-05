@@ -31,7 +31,13 @@ The token needs to be set into the header
 ```
 X-CSRFToken: qcRSMTl1tTJUMlSoyL4UpJ4y2iLb6k0KjiCCFT1gUan3U07iVzOgwToiW39YAd5P
 ```
-
+At the same time the token also needs to be set a cookie:
+```
+[name: csrftoken]
+[value: dRjCJoooJnIxdWAlE9XUoTAc6Ljd9lMXrGdOejfgYyVzAJ1oL7tyumsLaPyIFyTz]
+[domain: dev.glycam.org]
+[path: /]
+```
 
 **Request:**
 
