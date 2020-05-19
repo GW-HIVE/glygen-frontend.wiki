@@ -48,7 +48,7 @@ Steps for deploying source code to a server with maven script.
 
 + update this repository, pull the latest GitHub changes
   ```
-  git pull
+  git pull origin ver_??
   ```
   you'll be prompted for your GitHub username and password, enter them.
 
