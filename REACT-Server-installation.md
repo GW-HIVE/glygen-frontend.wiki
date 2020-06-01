@@ -26,6 +26,12 @@ Steps for deploying source code to a server with maven script.
   ```
   cd glygen-frontend
   ```
++ (do this step if you are deploying this branch for the first time else skip to next).
+
+  ```
+  git pull
+  ```
+  you'll be prompted for your GitHub username and password, enter them.
 
 + Change to the GitHub branch you wish to update on the server.
   git checkout <branch_name>
