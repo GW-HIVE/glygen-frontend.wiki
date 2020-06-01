@@ -52,11 +52,6 @@ Steps for deploying source code to a server with maven script.
   ```
   you'll be prompted for your GitHub username and password, enter them.
 
-+ Now move to folder "\Front-End"
-  ```
-  cd Front-End
-  ```
-
 + Deploying code by running maven script
     + For Dev server:
       ```
