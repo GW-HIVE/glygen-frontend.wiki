@@ -27,6 +27,8 @@
       4. sudo npm install react-helmet
       5. sudo npm install react-router-dom
       6. sudo npm install react-scripts
+      7. sudo npm install @material-ui/core
+      8. sudo npm install @material-ui/icons
 ### 5. Learn react
 1. [reacttraining.com](https://reacttraining.com/react-router/web/guides/quick-start)
 2. [reactjs.org](https://reactjs.org/docs/getting-started.html)
