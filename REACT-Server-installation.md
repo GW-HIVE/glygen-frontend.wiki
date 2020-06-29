@@ -29,7 +29,7 @@ Steps for deploying source code to a server with maven script.
 + (do this step if you are deploying this branch for the first time else skip to next).
 
   ```
-  git pull
+  git pull or use git pull origin ver_??
   ```
   you'll be prompted for your GitHub username and password, enter them.
 
