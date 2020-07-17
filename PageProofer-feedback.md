@@ -14,7 +14,7 @@ It is fairly easy to use the tool. To see a demo on how to use the tool [click h
 Note: When you click on the screenshot button, please wait for a few seconds, as the feedback pop-up will disappear, take a screenshot and then reappear.
 
 
-Page proofer beta and test changes to be made. Make sure you use proper test and beta link.
+Page proofer beta and test changes to be made are shown below. Make sure you use proper test and beta link.
 
 ```
 /**
