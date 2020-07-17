@@ -12,3 +12,27 @@ It is fairly easy to use the tool. To see a demo on how to use the tool [click h
 
 
 Note: When you click on the screenshot button, please wait for a few seconds, as the feedback pop-up will disappear, take a screenshot and then reappear.
+
+
+Page proofer beta and test changes to be made. Make sure you use proper test and beta link.
+/**
+ * for the page proofer feedback.
+ */
+function pageProofer(d, t) {
+	var url = "";
+
+	if (GLYGEN_ENV === "beta") 
+		url = "//app.pageproofer.com/overlay/js/3502/1801";
+
+	if (GLYGEN_ENV === "test")
+		url = "//app.pageproofer.com/overlay/js/3487/1801";
+
+	if (GLYGEN_ENV === "beta" || GLYGEN_ENV === "test") {
+		var pp = d.createElement(t),
+			s = d.getElementsByTagName(t)[0];
+		pp.src = url;
+		pp.type = "text/javascript";
+		pp.async = true;
+		s.parentNode.insertBefore(pp, s);
+	}
+}
