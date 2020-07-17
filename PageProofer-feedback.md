@@ -15,9 +15,11 @@ Note: When you click on the screenshot button, please wait for a few seconds, as
 
 
 Page proofer beta and test changes to be made. Make sure you use proper test and beta link.
+
 /**
  * for the page proofer feedback.
  */
+
 function pageProofer(d, t) {
 	var url = "";
 
