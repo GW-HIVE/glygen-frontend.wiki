@@ -40,3 +40,8 @@ function pageProofer(d, t) {
 	}
 }
 ```
+
+```
+pageProofer(document, "script");
+```
+
