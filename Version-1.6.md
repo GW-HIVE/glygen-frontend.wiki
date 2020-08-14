@@ -5,6 +5,6 @@ Detailed changelog of version 1.6 (Release date: August 2020):
 * Added new GlyGen presentation to Media page.
 * Added papers to "Our Papers" section in How to Cite page.
 * Updated frameworks that are used in current version.
-* Grupped License, Privacy Policy, and Disclaimer into one page.
+* Grouped License, Privacy Policy, and Disclaimer into one page.
 * Updated new and former GlyGen members.
 
