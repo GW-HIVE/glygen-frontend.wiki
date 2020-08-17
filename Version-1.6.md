@@ -7,4 +7,5 @@ Detailed changelog of version 1.6 (Release date: August 2020):
 * Updated frameworks that are used in current version.
 * Grouped License, Privacy Policy, and Disclaimer into one page.
 * Updated new and former GlyGen members.
-
+* New metadata for all pages.
+* New resources in license page.
