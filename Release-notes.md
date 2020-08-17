@@ -1,3 +1,18 @@
+## Version 1.6
+
+* React Migration.
+* Text and style updates.
+* Four new search cards in homepage.
+* New presentation in Media page.
+* Our papers in How to Cite page.
+* Updated frameworks.
+* Informational page are grouped.
+* GlyGen members updates.
+* Updated metadata.
+* New license resources.
+
+  For a detailed description of all changes see [here](Version-1.6)
+
 ## Version 1.5
 * Isoform Alignment.
 * Homolog Alignment.
