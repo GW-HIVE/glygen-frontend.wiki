@@ -1,6 +1,7 @@
 ## Version 1.6
 
 * React Migration.
+* Semantic url implantation.
 * Text and style updates.
 * Four new search cards in homepage.
 * New presentation in Media page.
