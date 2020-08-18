@@ -1,5 +1,6 @@
 Detailed changelog of version 1.6 (Release date: August 2020):
 * Migrated GlyGen into a new platform via React.js.
+* Semantic url implantation.
 * Updated text, style, look, and feel of the new GlyGen portal.
 * Added Composition, Structure Browser, Data, API, and Sparql cards to homepage.
 * Added new GlyGen presentation to Media page.
