@@ -1,4 +1,4 @@
-Detailed changelog of version 1.6 (Release date: August 2020):
+Detailed changelog of version 1.6 (Release date: August 17, 2020):
 * Migrated GlyGen into a new platform via React.js.
 * Semantic url implementation.
 * Updated text, style, look, and feel of the new GlyGen portal.
