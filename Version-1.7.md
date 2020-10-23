@@ -15,3 +15,9 @@ Detailed changelog of version 1.7 (Release date: October 2020):
 * Pubmed ID typeahead support.
 * Disease section on protein details page.
 * Glycan Ligands section on protein details page.
+* Mutagenesis table in protein details.
+* Glycosylation table with four different categories in protein details.
+* Single Nucleotide Variation table with two different categories in protein details.
+* Protvista button on multiple tab of protein details.
+* Protvista page with Mutagenesis, Single Nucleotide Variation information.
+* Siteview page with Mutagenesis, Single Nucleotide Variation information. Also, a new API connected.
