@@ -62,22 +62,28 @@ Steps for deploying source code to a server with maven script.
   ```
   you'll be prompted for your GitHub username and password, enter them.
 
-+ Deploying code by running maven script
++ Deploying code by running script. For 'sudo' command please use server password.
     + For Dev server:
       ```
       make -f MakeFile dev
       ```
     + For Test server:
       ```
+      sudo systemctl start docker-glygen-frontend-test.service
       make -f MakeFile test
+      sudo systemctl start docker-glygen-frontend-test.service
       ```
     + For Beta server:
       ```
+      sudo systemctl start docker-glygen-frontend-beta.service
       make -f MakeFile beta
+      sudo systemctl start docker-glygen-frontend-beta.service
       ```
     + For Production server:
       ```
+      sudo systemctl start docker-glygen-frontend-prod.service
       make -f MakeFile prod
+      sudo systemctl start docker-glygen-frontend-prod.service
       ```
   You'll receive a message, stating "Creating glygen-frontend-dev/glygen-frontend-test/glygen-frontend-beta/glygen-frontend ... done" and a list of deleted dangling images. If this is not the message, please contact your supervisor or Rene.
 
