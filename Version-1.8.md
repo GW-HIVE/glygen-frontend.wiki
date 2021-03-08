@@ -13,5 +13,6 @@ Detailed changelog of version 1.8 (Release date: March 8th, 2021
 * Scoring of search results.
 * Pro integration.
 * Site-specific search page.
-* SandBox tool.
+* Sand Box tool.
+* Composition search templates.
 * Bug fixing.
