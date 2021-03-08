@@ -22,6 +22,7 @@ Detailed changelog of version 1.8 (Release date: March 8th, 2021
 * Sand Box tool button from the glycan details page.
 * Bug fixing.
 
+  For a detailed description of all changes see [here](Version-1.8)
 
 ## Version 1.6
 
