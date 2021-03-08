@@ -50,7 +50,26 @@
 * Make sure to do this at the last step.
 * Under `https://github.com/GW-HIVE/glygen-frontend/releases`, click on "Draft a new release".
 * Select the appropriate target branch for tag creation.
-* Keep the same name for tag version and release title. (for ex.: `v1.1.1`)
+* Keep the same name for the tag version and release the title. (for ex.: `v1.1.1`)
 * Similarly create release tag in the public repository `https://github.com/glygener/glygen-frontend/releases`.
 
 {Note: **important** - do not keep tag name same as the branch name}
+
+## Release notes updates
+The release notes updates for related version have to be done in these places:
+
+https://github.com/glygener/glygen-frontend/wiki/Release-notes
+
+https://github.com/glygener/glygen-frontend/wiki/Version-1.8
+
+https://github.com/GW-HIVE/glygen-frontend/wiki/Release-notes
+
+https://github.com/GW-HIVE/glygen-frontend/wiki/Version-1.8
+
+https://github.com/GW-HIVE/glygen-frontend/wiki/Version-1.8-milestones
+
+https://wiki.glygen.org/index.php/Portal_release_notes
+
+https://wiki.glygen.org/index.php/Portal_release_notes/1.8
+
+
