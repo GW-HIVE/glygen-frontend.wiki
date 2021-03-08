@@ -1,14 +1,6 @@
 ## Version 1.8
 
-Detailed changelog of version 1.8 (Release date: March 8th, 2021
-
 * GlyGen Mapper (ID mapping).
-* Event alert.
-* New resource and license.
-* Added new tools to the header.
-* About us and team members' updates.
-* New posters in media/portfolio.
-* Animated GlyGen logo.
 * Supersearch.
 * Cell line and tissue data.
 * Tracking of IDs (merged, renamed, deleted).
@@ -17,23 +9,35 @@ Detailed changelog of version 1.8 (Release date: March 8th, 2021
 * Site-specific search page.
 * Sand Box tool.
 * Composition search templates.
-* SNFG symbols next to the monosaccharide name in composition search tooltip.
-* Back button on glycan, protein, and motif details page.
-* Sand Box tool button from the glycan details page.
 * Bug fixing.
 
   For a detailed description of all changes see [here](Version-1.8)
 
+## Version 1.7
+
+* PTM annotations table in protein details.
+* List of synthesized Glycans to Enzymes (Proteins) table.
+* List of motifs page.
+* Gene and protein names.
+* Subsumption option for species search on Glycan advanced search page.		
+* Subsumption option for glycan ID search on Glycan advanced search page.	
+* Binding Protein search on Glycan advanced search page.	
+* Glycan Binding Protein section on Glycan details page.
+* Covalently Attached Glycan search on Protein advanced search page.	
+* Bound Glycan search on Protein advanced search page. 
+
+  For a detailed description of all changes see [here](Version-1.7)
+
 ## Version 1.6
 
 * React Migration.
-* Semantic url implementation.
+* Semantic URL implementation.
 * Text and style updates.
-* Four new search cards in homepage.
-* New presentation in Media page.
-* Our papers in How to Cite page.
+* Four new search cards on the homepage.
+* New presentation on the Media page.
+* Our papers on the How to Cite page.
 * Updated frameworks.
-* Informational page are grouped.
+* Informational pages are grouped.
 * GlyGen members updates.
 * Updated metadata.
 * New license resources.
