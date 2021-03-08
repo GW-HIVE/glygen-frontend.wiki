@@ -1,4 +1,4 @@
-Detailed changelog of version 1.8 (Release date: March 8th, 2021
+Detailed changelog of version 1.8 (Release date: March 15th, 2021
 
 * GlyGen Mapper (ID mapping).
 * Event alert.
@@ -16,6 +16,6 @@ Detailed changelog of version 1.8 (Release date: March 8th, 2021
 * Sand Box tool.
 * Composition search templates.
 * SNFG symbols next to the monosaccharide name in composition search tooltip.
-* Back button on glycan, protein and motif details page.
-* Sand Box tool button from glycan details page.
+* Back button on glycan, protein, and motif details page.
+* Sand Box tool button from the glycan details page.
 * Bug fixing.
