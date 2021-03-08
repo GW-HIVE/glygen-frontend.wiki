@@ -15,4 +15,6 @@ Detailed changelog of version 1.8 (Release date: March 8th, 2021
 * Site-specific search page.
 * Sand Box tool.
 * Composition search templates.
+* SNFG symbols next to the monosaccharide name in Composition search tooltip.
+* Back button on glycan, protein and motif details page.
 * Bug fixing.
