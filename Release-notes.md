@@ -5,7 +5,9 @@
 * Cell line and tissue data.
 * Tracking of IDs (merged, renamed, deleted).
 * Scoring of search results.
-* Pro integration.
+* Pro Integration.
+* History section on detail page.
+* Quick Search init used in a page.
 * Site-specific search page.
 * Sand Box tool.
 * Composition search templates.
