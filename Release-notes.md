@@ -3,13 +3,15 @@
 * GlyGen Mapper (ID mapping).
 * Supersearch.
 * Cell line and tissue data.
+* Protein and glycan list table display wtr to Hit score.
+* CrossRef section display change.
 * Tracking of IDs (merged, renamed, deleted).
 * Scoring of search results.
 * Pro Integration.
-* History section on detail page.
+* History section on the detail page.
 * Quick Search init used in a page.
 * Site-specific search page.
-* Sand Box tool.
+* SandBox tool.
 * Composition search templates.
 * Bug fixing.
 
