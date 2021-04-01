@@ -1,4 +1,4 @@
-Detailed changelog of version 1.8 (Release date: March 15th, 2021
+Detailed changelog of version 1.8 (Release date: April 1st, 2021
 
 * GlyGen Mapper (ID mapping).
 * Event alert.
