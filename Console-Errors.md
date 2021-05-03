@@ -1,6 +1,6 @@
 # Console Errors
 
-# Warning: validateDOMNesting(...): <div> cannot appear as a child of <p>.
+## Warning: validateDOMNesting(...): <div> cannot appear as a child of <p>.
       Row was wrapped with <p></p> tag react Row and Col was creating div under the <P> so replacing <p> with <Div> 
 
 ## Received `true` for a non-boolean attribute `fluid`.
