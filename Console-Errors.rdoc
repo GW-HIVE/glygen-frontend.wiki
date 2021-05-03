@@ -1,0 +1,22 @@
+Console Errors
+
+1) validateDOMNesting(...): <div> cannot appear as a child of <p>.*))
+      Row was wrapped with <p></p> tag react Row and Col was creating div under the <P> so replacing <p> with <Div> 
+
+2) `true` for a non-boolean attribute `fluid`.
+   pass a string instead: fluid="true" 
+3) Received `false` for a non-boolean attribute.
+   out={value.toString()}.
+4) AccordionCollapse it without={condition && value}, 
+   pass out={condition ? value : undefined}
+5) Each child in a list should have a unique "key" prop,(Note:It is not general solution it just way it can be solve at the various place by finding unique key
+  *  At Composition :  replace <>. with <React.Fragment key={item.name}>
+6)Received `true` for a non-boolean attribute `button`.
+    button="true"
+7)Invalid DOM property `maxlength`. Did you mean `maxLength`?
+    minlength has changed to minLength, maxlength has changed to maxLength
+8)The prop `dataSize` is marked as required in `PaginationTotal`, but its value is `undefined`.(note: this error has been fixed at all list pages)
+  const [totalSize, setTotalSize] = useState(0);
+
+
+
