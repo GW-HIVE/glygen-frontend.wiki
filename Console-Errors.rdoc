@@ -29,3 +29,11 @@ Console Errors
    Use <Grid item className="badge-grid" xs={12}> instead of <Grid className="badge-grid" xs={12}>. Use 'item' prop in <Grid> in case you use `xs` prop.
 14) Encountered two children with the same key, `glytoucan_ac`. Keys should be unique so that components maintain their identity across updates.
     In table columns 'dataField' name can’t be same. Use dummy name like "image" but don't use same 'dataField' key.
+
+Unresolved Console Errors:
+Do mention page name.
+
+1) Each child in a list should have a unique "key" prop. Check the render method of `ProteinDetail`.
+   Page names: ProteinDetail.
+2) Each child in a list should have a unique "key" prop. Check the render method of `Body`.
+   Page names: ProteinDetail.
