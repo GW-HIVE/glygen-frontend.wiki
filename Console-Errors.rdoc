@@ -17,6 +17,15 @@ Console Errors
     minlength has changed to minLength, maxlength has changed to maxLength
 8)The prop `dataSize` is marked as required in `PaginationTotal`, but its value is `undefined`.(note: this error has been fixed at all list pages)
   const [totalSize, setTotalSize] = useState(0);
-
-
-
+9) <p> cannot appear as a child of <table>.
+   Use <div className="mb-3"> instead of <p>.
+10) <ul> cannot appear as a child of <table>.
+   Use <div className="mb-3"> instead of <p>.
+11) <table> cannot appear as a child of <table>.
+   Don't nest <table>. Use <div> instead of outer <table>.
+12) Received `false` for a non-boolean attribute `out`. If you want to write it to the DOM, pass a string instead: out="false" or out={value.toString()}.
+   Use out={(collapsed.history ? "false" : "true")}.
+13) Failed prop type: The prop `xs` of `Grid` must be used on `item`.
+   Use <Grid item className="badge-grid" xs={12}> instead of <Grid className="badge-grid" xs={12}>. Use 'item' prop in <Grid> in case you use `xs` prop.
+14) Encountered two children with the same key, `glytoucan_ac`. Keys should be unique so that components maintain their identity across updates.
+    In table columns 'dataField' name can’t be same. Use dummy name like "image" but don't use same 'dataField' key.
