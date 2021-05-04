@@ -37,3 +37,10 @@ Do mention page name.
    Page names: ProteinDetail.
 2) Each child in a list should have a unique "key" prop. Check the render method of `Body`.
    Page names: ProteinDetail.
+3) Failed prop type: Invalid prop `variant` of value `p` supplied to `ForwardRef(Typography)`, expected one of ["h1","h2","h3","h4","h5","h6","subtitle1","subtitle2","body1","body2","caption","button","overline","srOnly","inherit"].
+   Page names: ProteinTutorial, GlycanTutorial.
+4) Access to font at 'https://public.slidesharecdn.com/fonts/fontawesome-webfont.woff2?v=4.3.0?cb=1619653349' from origin 'https://www.slideshare.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+   Page names: ProteinTutorial, GlycanTutorial.
+5) GET https://public.slidesharecdn.com/fonts/fontawesome-webfont.woff2?v=4.3.0?cb=1619653349 net::ERR_FAILED
+   Page names: ProteinTutorial, GlycanTutorial.
+
