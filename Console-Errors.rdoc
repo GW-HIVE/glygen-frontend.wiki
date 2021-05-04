@@ -1,4 +1,4 @@
-Console Errors
+= Console Errors
 
 1) validateDOMNesting(...): <div> cannot appear as a child of <p>.*))
       Row was wrapped with <p></p> tag react Row and Col was creating div under the <P> so replacing <p> with <Div> 
@@ -30,7 +30,7 @@ Console Errors
 14) Encountered two children with the same key, `glytoucan_ac`. Keys should be unique so that components maintain their identity across updates.
     In table columns 'dataField' name can’t be same. Use dummy name like "image" but don't use same 'dataField' key.
 
-Unresolved Console Errors:
+= Unresolved Console Errors:
 Do mention page name.
 
 1) Each child in a list should have a unique "key" prop. Check the render method of `ProteinDetail`.
