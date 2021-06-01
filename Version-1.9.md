@@ -9,6 +9,6 @@ Detailed changelog for version 1.9 (Release date: , 2021
 * Glycation data in Protein detail, Sequence section, and Protvista.
 * Subsumption information on Glycan details page.
 * Added notes to Glycosylation, Mutagenesis, Phosphorylation, and Glycation.
-* Updated resources.
+* Added new database "GPTWiki" resource and fixed links on the Resources page.
 * New presentations on the Media page. 
 * Bug fixing.
