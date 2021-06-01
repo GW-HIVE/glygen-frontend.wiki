@@ -10,4 +10,5 @@ Detailed changelog for version 1.9 (Release date: , 2021
 * Subsumption information on Glycan details page.
 * Added notes to Glycosylation, Mutagenesis, Phosphorylation, and Glycation.
 * Updated resources.
+* New presentations on the Media page. 
 * Bug fixing.
