@@ -17,3 +17,8 @@ P01588-1,	G90784AP
 P01588-1,	G48488CO
 P01861-1,	G78059CC
 P01861-1,	G23863VK
+
+
+7) Most used and most of information Id's for Protein and Glycan:
+Protein Id: P14210
+Glycan ID: G17689DH
