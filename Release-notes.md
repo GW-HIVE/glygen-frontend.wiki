@@ -8,7 +8,7 @@ Detailed changelog for version 1.10 (Release date: September 2021)
 * Glycan List export into different formats (GRITS, Byonic).
 * Sorting option for papers.
 * Dropdown for Glycan ID namespace in search.
-* Search result explanation function.
+* Search result explanation function (Hit score tooltip).
 * Glycosylation abundance data.
 * URL passed searches.
 * Glycan category on global search result for proteins.
