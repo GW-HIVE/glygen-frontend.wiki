@@ -3,7 +3,7 @@ Google Search Console and Google My Business are using same email and password a
 **Google Analytics**
  * URL: https://analytics.google.com/
  * email: myGlyGen@gmail.com
- * password:  3A2&SEpcTn19
+ * password:  3A2&SEpcTn21
 
 **Google My Business**
  * https://business.google.com/u/1/dashboard/l/17357271602580952671?hl=en
