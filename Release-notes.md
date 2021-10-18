@@ -1,5 +1,5 @@
 ## Version 1.10
-Detailed changelog for version 1.10 (Release date: October 2021)
+Detailed changelog for version 1.10 (Release date: October 16th, 2021)
 
 * Support of composition strings in simple and global search.
 * Batch search feedback.
