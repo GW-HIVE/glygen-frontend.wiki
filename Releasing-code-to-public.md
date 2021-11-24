@@ -3,9 +3,6 @@
 [![private repo](https://img.shields.io/badge/repo-private-yellowgreen.svg)](https://github.com/GW-HIVE/glygen-frontend/tree/master/Front-End)
 ## Public GitHub repository credentials
 * URL - https://github.com/glygener
-* Username - glygener
-* Email - myglygen@gmail.com
-* Password (Jan 2020) - **glygenu01** (zero 1) all in small case
 
 ## Moving the code to the public repository
 * Checkout the branch: On the `GW-HIVE/glygen-frontend` (private) repository switch to the branch you wish to release.
@@ -31,11 +28,11 @@
 * From the command line, change into the repository directory.
 * Set your username:
   ```bash
-  git config user.name "glygener"
+  git config user.name <user_name>
   ```
 * Set your email address:
   ```bash
-  git config user.email "myglygen@gmail.com"
+  git config user.email <email>
   ```
 * Verify your configuration by displaying your configuration file:
   ```bash
