@@ -3,15 +3,15 @@ Steps for deploying source code to a server with maven script.
 
 + VPN to GW server: 
 
-  go.vpn.gwu.edu
+  GW vpn server
 
 + connect to the GW server (ex.: GW test server)
 
   Open your terminal and type the following
 
-  ssh <user_name>@glygen-vm-tst.biochemistry.gwu.edu
+  ssh <user_name>@server
   ```
-  ssh glagarwal@glygen-vm-tst.biochemistry.gwu.edu
+  ssh <user_name>@<server>
   ```
   you'll be prompted for your username and password, enter them.
 
