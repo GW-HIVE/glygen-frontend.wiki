@@ -9,7 +9,7 @@ Steps for deploying source code to a server with maven script.
 
   Open your terminal and type the following
 
-  ssh <user_name>@<server>
+  ssh <user_name>@server
   ```
   ssh <user_name>@<server>
   ```
