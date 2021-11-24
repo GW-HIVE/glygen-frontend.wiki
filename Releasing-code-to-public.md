@@ -1,7 +1,7 @@
 # Releasing the code to GitHub public repository
 [![public repo](https://img.shields.io/badge/repo-public-brightgreen.svg)](https://github.com/glygener/glygen-frontend)
 [![private repo](https://img.shields.io/badge/repo-private-yellowgreen.svg)](https://github.com/GW-HIVE/glygen-frontend/tree/master/Front-End)
-## Public GitHub repository credentials
+## Public GitHub repository
 * URL - https://github.com/glygener
 
 ## Moving the code to the public repository
