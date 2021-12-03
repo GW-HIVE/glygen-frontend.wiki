@@ -19,7 +19,7 @@ Steps for deploying source code to a server with maven script.
 
   Clone the git repository:
   ```
-  git clone https://github.com/GW-HIVE/glygen-frontend.git
+  git clone https://github.com/glygener/glygen-frontend.git
   ```
 
 + Move to folder "\glygen-frontend"
